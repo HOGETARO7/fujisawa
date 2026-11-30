@@ -33,6 +33,8 @@ var SPOTS = [
   {"name": "Daikoku Bridge (Koide River)", "area": "Endo", "lat": 35.385017, "lng": 139.4307, "desc": "Bridge in Endo over the Koide River, start of the roughly 3 km red spider lily stretch tended by local volunteers.", "anchor": "#spot-31", "note": "Pin is at the Daikoku Bridge plaza on the Koide River"},
   {"name": "Samuel Cocking Garden (greenhouse ruins)", "area": "Enoshima", "lat": 35.29962, "lng": 139.478583, "desc": "Garden at Enoshima 2-3-28 where the brick ruins of Cocking's Meiji-era greenhouse, destroyed in 1923 and rediscovered in 2002, are preserved.", "anchor": "#spot-32", "note": "Pin is at the Samuel Cocking Garden entrance"},
   {"name": "Muraoka Castle Ruins Park", "area": "Muraoka-Higashi", "lat": 35.344562, "lng": 139.507734, "desc": "Park at Muraoka-Higashi 3-28 on the hill told to be Taira no Yoshifumi's residence, with a 1932 castle-site monument.", "anchor": "#spot-33"},
+  {"name": "Saba Shrine (Imada)", "area": "Shonandai", "lat": 35.3968347, "lng": 139.4746372, "desc": "Shrine at Shonandai 7-201, founded in 1702, one of twelve Saba shrines along the Sakai River enshrining Minamoto no Yoshitomo.", "anchor": "#spot-34"},
+  {"name": "Benkei-zuka Mound", "area": "Honcho / Shirahata", "lat": 35.34683, "lng": 139.481162, "desc": "Mound in Fujisawahoncho 4-5-21 where, in folklore, Benkei's spirit flew after Yoshitsune. Legend only — please be respectful and do not enter private land.", "anchor": "#spot-35"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
