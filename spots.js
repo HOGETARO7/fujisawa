@@ -27,6 +27,8 @@ var SPOTS = [
   {"name": "Kugenuma Beach (birthplace of Japanese surfing)", "area": "Kugenuma Coast", "lat": 35.3198083, "lng": 139.4707936, "desc": "Beach in Kugenuma-Kaigan where US servicemen surfed from 1951 and local students learned longboarding in 1961, founding Japan's first surfers' club in 1962.", "anchor": "#spot-24", "note": "Pin is at Kugenuma Coast, the beach district"},
   {"name": "Kugenuma Fushimi Inari Shrine", "area": "Kugenuma Coast", "lat": 35.320791, "lng": 139.463425, "desc": "Inari shrine at Kugenuma-Kaigan 5-11-17, founded in 1943 with a divided spirit from Kyoto Fushimi Inari Taisha.", "anchor": "#spot-26"},
   {"name": "Boat Jizo of Oba (Fune Jizo)", "area": "Oba", "lat": 35.358138, "lng": 139.452758, "desc": "Boat-shaped Jizo at Oba-Joshita 5202-7, site of the folklore of the old woman and the fall of Oba Castle. Legend only — please be respectful and do not enter private land.", "anchor": "#spot-27"},
+  {"name": "Fujisawa Airfield site (Ebara Fujisawa Plant)", "area": "Hon-Fujisawa", "lat": 35.35819, "lng": 139.46379, "desc": "Site of the wartime Fujisawa Naval Air Group airfield at Hon-Fujisawa 4-2-1, now mostly the Ebara Fujisawa Plant.", "anchor": "#spot-28", "note": "Pin is at the Ebara Fujisawa Plant, which covers most of the former airfield site"},
+  {"name": "Kao-in Temple", "area": "Nishimatano", "lat": 35.376806, "lng": 139.48972, "desc": "Soto Zen temple at Nishimatano 866, founded in 1604, keeping the Enma statue rescued from a fire in 1840. Please visit respectfully.", "anchor": "#spot-29"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
