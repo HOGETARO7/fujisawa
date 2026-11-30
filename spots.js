@@ -24,9 +24,11 @@ var SPOTS = [
   {"name": "Oguri-zuka Mound", "area": "Nishimatano", "lat": 35.379514, "lng": 139.486212, "desc": "Mound at Nishimatano 410, told in folklore as Oguri Hangan's grave and the entrance to the underworld. Legend only — please be respectful and do not enter private land.", "anchor": "#spot-21"},
   {"name": "Enoden Fujisawa Station", "area": "Minami-Fujisawa", "lat": 35.33722, "lng": 139.48722, "desc": "Terminus of the Enoden at Minami-Fujisawa 21-1. The line opened from here in 1902 and survived a near-closure in the 1960s.", "anchor": "#spot-22"},
   {"name": "Gotenbe Park (Fujisawa Goten site)", "area": "Fujisawa Goten", "lat": 35.35028, "lng": 139.48, "desc": "Park in Fujisawa 2-chome named after Tokugawa Ieyasu's Fujisawa Goten palace, used by three shoguns and demolished after 1657.", "anchor": "#spot-23", "note": "Pin is at Gotenbe Park, beside the former palace grounds"},
+  {"name": "Kugenuma Beach (birthplace of Japanese surfing)", "area": "Kugenuma Coast", "lat": 35.3198083, "lng": 139.4707936, "desc": "Beach in Kugenuma-Kaigan where US servicemen surfed from 1951 and local students learned longboarding in 1961, founding Japan's first surfers' club in 1962.", "anchor": "#spot-24", "note": "Pin is at Kugenuma Coast, the beach district"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
 var SPOTS_UNCONFIRMED = [
   {"no": 13, "area": "Katase / Enoshima", "title": "The Five-Headed Dragon and the Heavenly Maiden", "memo": "The legend spans the whole island, so no pin for now."},
+  {"no": 25, "area": "Katase Coast", "title": "Nishihama Lifeguards — Japan's First Lifeguard Club", "memo": "座標未確認: the patrolled beach stretches about 1 km from the Sakai River to the Hikiji River and no single verified point was obtained, so no pin for now."},
 ];
