@@ -37,6 +37,8 @@ var SPOTS = [
   {"name": "Benkei-zuka Mound", "area": "Honcho / Shirahata", "lat": 35.34683, "lng": 139.481162, "desc": "Mound in Fujisawahoncho 4-5-21 where, in folklore, Benkei's spirit flew after Yoshitsune. Legend only — please be respectful and do not enter private land.", "anchor": "#spot-35"},
   {"name": "Minami-Kajiyama Site", "area": "Ishikawa / Mutsuai", "lat": 35.3836114, "lng": 139.4517558, "desc": "One of Fujisawa's largest ancient settlement sites, excavated over eight years from 1984 across some 50,000 square metres on a plateau west of the Hikiji River.", "anchor": "#spot-36", "note": "Pin is at the Ishikawa district; the excavated site is now a residential area"},
   {"name": "Nishitomi Kaizuka Shell Mound", "area": "Nishitomi", "lat": 35.3524356, "lng": 139.4845861, "desc": "City-designated historic shell mound (Site No. 46) in Nishitomi near Yugyoji, excavated in at least seven campaigns.", "anchor": "#spot-37", "note": "Pin is at the Nishitomi district"},
+  {"name": "Miyamae Goryo Shrine", "area": "Miyamae", "lat": 35.3373611, "lng": 139.5084167, "desc": "Shrine at Miyamae 560, founded in 940 according to tradition; mother shrine of sixteen Goryo shrines and home to the legend of Kamakura Gongoro Kagemasa.", "anchor": "#spot-38"},
+  {"name": "Jinkoji Cave Tombs", "area": "Kawana", "lat": 35.330056, "lng": 139.497306, "desc": "Cave tomb cluster at Kawana 584, cut in the 7th-8th centuries, excavated in 1968 and designated a city historic site in 1977.", "anchor": "#spot-39"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
