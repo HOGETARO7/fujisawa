@@ -67,6 +67,20 @@
   .sister-cta .m-desc { color: var(--muted); font-size: 14.5px; margin-top: 4px; font-weight: 600; }
   .sister-cta .m-go { color: #14705f; font-size: 14px; font-weight: 900; letter-spacing: .08em; }
 
+  .map3d-cta {
+    display: block; text-decoration: none; color: var(--ink);
+    margin: 30px auto 0; max-width: 680px; text-align: left;
+    background: linear-gradient(120deg, #cdeffd, #a5e3ff 45%, #7fd4f7 70%, #ffe9c9);
+    border: 3px solid #ffffff; border-radius: var(--radius); padding: 20px 26px;
+    box-shadow: 0 10px 24px rgba(11, 111, 164, 0.25);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .map3d-cta:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(11, 111, 164, 0.35); }
+  .map3d-cta .m-eyebrow { font-size: 12.5px; letter-spacing: .22em; color: #0b6fa4; font-weight: 800; }
+  .map3d-cta .m-title { font-size: clamp(20px, 5vw, 25px); font-weight: 900; margin-top: 4px; }
+  .map3d-cta .m-desc { color: var(--muted); font-size: 14.5px; margin-top: 4px; font-weight: 600; }
+  .map3d-cta .m-go { color: #0b6fa4; font-size: 14px; font-weight: 900; letter-spacing: .08em; }
+
   /* ---------- embedded 2D map ---------- */
   .map2d-embed {
     margin: 16px auto 0; text-align: left; color: #243044;
@@ -254,6 +268,13 @@
     <p class="tagline">More than Enoshima. Fujisawa has 1,300 years of layers.</p>
     <p class="lead">A Tokaido post town, a temple that mourned friend and foe alike, legends around Yoshitsune, a temple still honoring Mongol envoys, an earthen Sengoku castle, and a villa district loved by writers. This is Fujisawa one step behind the tourist signs.</p>
 
+    <a class="map3d-cta" href="https://hogetaro7.github.io/fujisawa-map/">
+      <div class="m-eyebrow">3D MAP</div>
+      <div class="m-title">🏝️ Fujisawa 3D Map</div>
+      <p class="m-desc">Spin a floating-island Fujisawa in 3D: Enoshima and the Sea Candle, the Shonan Monorail gliding overhead, surfers off Kugenuma. Start from the air and get the shape of the city.</p>
+      <span class="m-go">Open the 3D map →</span>
+    </a>
+
     <div class="map2d-embed" id="map2d">
       <div class="me-head">
         <span class="me-title">🗺️ Deep Fujisawa 2D Map</span>
@@ -273,6 +294,7 @@
     </a>
 
     <nav class="toc">
+      <a href="https://hogetaro7.github.io/fujisawa-map/">3D Map</a>
       <a href="#map2d">2D Map</a>
       <a href="#deep">Deep Spots</a>
       <a href="#legends">Legends &amp; Ghost Tales</a>
