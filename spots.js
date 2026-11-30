@@ -20,6 +20,8 @@ var SPOTS = [
   {"name": "Katase Suwa Shrine", "area": "Katase", "lat": 35.317111, "lng": 139.486115, "desc": "Shrine founded in 723 in Katase, said to be the oldest branch of Suwa Taisha in Japan.", "anchor": "#spot-17"},
   {"name": "Katase-Enoshima Station", "area": "Katase Coast", "lat": 35.30889, "lng": 139.48333, "desc": "Odakyu terminus opened in 1929 at Katase-Kaigan 2-15-3, built like Ryugujo, the Dragon Palace.", "anchor": "#spot-18"},
   {"name": "Old Kondo House", "area": "Kugenuma-Higashi", "lat": 35.332902, "lng": 139.489044, "desc": "1925 villa by Arata Endo, a Frank Lloyd Wright apprentice, at Kugenuma-Higashi 8-1. Saved by citizens and relocated in 1981.", "anchor": "#spot-19"},
+  {"name": "Tsujido Seaside Park (former firing range)", "area": "Tsujido West Coast", "lat": 35.32083, "lng": 139.45, "desc": "Park opened in 1971 at Tsujido Nishi-Kaigan 3-2, on the former shogunate, navy and US firing range returned in 1959.", "anchor": "#spot-20"},
+  {"name": "Oguri-zuka Mound", "area": "Nishimatano", "lat": 35.379514, "lng": 139.486212, "desc": "Mound at Nishimatano 410, told in folklore as Oguri Hangan's grave and the entrance to the underworld. Legend only — please be respectful and do not enter private land.", "anchor": "#spot-21"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）

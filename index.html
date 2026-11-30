@@ -160,7 +160,7 @@
     background: linear-gradient(135deg, var(--accent), var(--sun));
     flex: none;
   }
-  .spots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .spots { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
   .spot {
     background: var(--card); border: 2px solid var(--card-border); border-radius: var(--radius);
     padding: 0;
@@ -548,6 +548,21 @@
           </div>
         </details>
       </article>
+      <article class="spot" id="spot-20">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">Tsujido West Coast</span>
+            <h3>Tsujido Firing Range — Three Centuries of Guns on the Beach</h3>
+            <p class="teaser">For 230 years this laid-back beach park was a firing range — shogunate, navy, then US forces.</p>
+            <img class="thumb" src="assets/img/tsujido-firing-range.webp" alt="Illustration of Tsujido Seaside Park with ghosted naval drills of the past behind the lawn">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/tsujido-firing-range.webp" alt="Tsujido firing range site, now Tsujido Seaside Park (illustration)">
+            <p>The shogunate opened a musketry ground on this coast in 1728, stretching from the Katase River to the Sagami River. The Imperial Navy later used Tsujido for artillery trials and recruit training, and US forces took it over after the war. Returned in 1959 after a local campaign, the ground opened as Tsujido Seaside Park in 1971 — its wide lawns are the old range, gone quiet.</p>
+            <p class="src-line">Source: Fujisawa City Archives digital exhibition / Wikipedia "Tsujido Seaside Park"</p>
+          </div>
+        </details>
+      </article>
     </div>
   </section>
 
@@ -585,6 +600,21 @@
             <img class="body-img" src="assets/img/five-headed-dragon.webp" alt="The five-headed dragon and the heavenly maiden (illustration)">
             <p>This is folklore from the Enoshima Engi, the island's origin tale. A five-headed dragon lived in the lake at Fukasawa and tormented the people. When the sea rose and Enoshima appeared, a heavenly maiden descended; the dragon fell in love, gave up its evil ways, and became a guardian of the people. It is said to have turned into a hill watching over the island, and Katase's "Tatsunokuchi" (dragon's mouth) place name is tied to this legend.</p>
             <p class="src-line">Source: Fujisawa City Tourism official site / Enoshima Shrine</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-21">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">Nishimatano</span>
+            <h3>Oguri Hangan — The Lord Who Came Back from the Dead</h3>
+            <p class="teaser">Two mounds in Nishimatano mark his grave in the underworld — and the door he crawled back through.</p>
+            <img class="thumb" src="assets/img/oguri-legend.webp" alt="Illustration of Oguri Hangan in a hand cart passing two grassy mounds in Nishimatano">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/oguri-legend.webp" alt="Oguri legend mounds, Nishimatano (illustration)">
+            <p>This is folklore from the Oguri legend, retold for centuries in sekkyo-joruri puppet theatre. Oguri Hangan, destroyed with his house, was buried, then dug up and carried in a cart toward Fujisawa, reviving on the way. In Nishimatano, the Oguri-zuka mound is told as his grave and the entrance to the underworld, while the nearby Sunafurui-zuka is the exit back to life. This is legend, not verified history.</p>
+            <p class="src-line">Source: City of Fujisawa cultural heritage hiking course (Nishimatano Oguri Legend course)</p>
           </div>
         </details>
       </article>
@@ -633,7 +663,9 @@
     "Hatori": "#ffa726",
     "Daigiri": "#7e57c2",
     "Kugenuma Coast": "#00897b",
-    "Kugenuma-Higashi": "#26c6da"
+    "Kugenuma-Higashi": "#26c6da",
+    "Tsujido West Coast": "#ff8a65",
+    "Nishimatano": "#3949ab"
   };
 
   var map = L.map("embed-map", { scrollWheelZoom: false });
