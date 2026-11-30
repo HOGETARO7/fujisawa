@@ -45,6 +45,8 @@ var SPOTS = [
   {"name": "Utsumochi Shrine", "area": "Uchimodori", "lat": 35.392028, "lng": 139.421583, "desc": "Ancient shrine at Uchimodori 3012, listed in the Engishiki register of 927; its present Shinmei-style hall was rebuilt in 1926 after the Great Kanto Earthquake.", "anchor": "#spot-43"},
   {"name": "Kodai Jingu (Karasumori Shrine)", "area": "Kugenuma Shinmei", "lat": 35.341667, "lng": 139.472917, "desc": "Shrine at Kugenuma Shinmei 2-11-5, founded in 832 by tradition, guardian of the Oba Mikuriya Ise estate, nicknamed the Crow Forest Shrine.", "anchor": "#spot-44"},
   {"name": "Sakaeyu Shonankan (sento)", "area": "Kameino / Mutsuai", "lat": 35.384106, "lng": 139.471969, "desc": "Old-style sento at Kameino 1-10-13 heating groundwater with firewood; since 2023 also home to the Ofuro no Engawa Mutsuai Bunko community library.", "anchor": "#spot-45"},
+  {"name": "Terrace Mall Shonan (Kantoku steel works site)", "area": "Tsujido Kandai", "lat": 35.33861, "lng": 139.44528, "desc": "Mall at Tsujido Kandai 1-3-1, on the site of the Kantoku steel works that stood north of Tsujido Station from 1938 to the 2000s.", "anchor": "#spot-46", "note": "Pin is at Terrace Mall Shonan, built on the former factory site"},
+  {"name": "Chigogafuchi", "area": "Enoshima", "lat": 35.2987385, "lng": 139.4744322, "desc": "Rocky shore at Enoshima 2-5-2 named, in folklore, for the lost temple page Shiragiku. Legend only — the rocks are slippery; stay on the paths and keep back from the edge.", "anchor": "#spot-47"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
