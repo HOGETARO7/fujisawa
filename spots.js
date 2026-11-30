@@ -31,6 +31,8 @@ var SPOTS = [
   {"name": "Kao-in Temple", "area": "Nishimatano", "lat": 35.376806, "lng": 139.48972, "desc": "Soto Zen temple at Nishimatano 866, founded in 1604, keeping the Enma statue rescued from a fire in 1840. Please visit respectfully.", "anchor": "#spot-29"},
   {"name": "Fujisawa SST Central Park", "area": "Tsujido Motomachi", "lat": 35.336056, "lng": 139.465411, "desc": "Central Park of Fujisawa Sustainable Smart Town at Tsujido Motomachi 6-11-3, built on the former Panasonic factory site and opened in 2014.", "anchor": "#spot-30", "note": "Pin is at Fujisawa SST Central Park, inside the smart town"},
   {"name": "Daikoku Bridge (Koide River)", "area": "Endo", "lat": 35.385017, "lng": 139.4307, "desc": "Bridge in Endo over the Koide River, start of the roughly 3 km red spider lily stretch tended by local volunteers.", "anchor": "#spot-31", "note": "Pin is at the Daikoku Bridge plaza on the Koide River"},
+  {"name": "Samuel Cocking Garden (greenhouse ruins)", "area": "Enoshima", "lat": 35.29962, "lng": 139.478583, "desc": "Garden at Enoshima 2-3-28 where the brick ruins of Cocking's Meiji-era greenhouse, destroyed in 1923 and rediscovered in 2002, are preserved.", "anchor": "#spot-32", "note": "Pin is at the Samuel Cocking Garden entrance"},
+  {"name": "Muraoka Castle Ruins Park", "area": "Muraoka-Higashi", "lat": 35.344562, "lng": 139.507734, "desc": "Park at Muraoka-Higashi 3-28 on the hill told to be Taira no Yoshifumi's residence, with a 1932 castle-site monument.", "anchor": "#spot-33"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
