@@ -25,6 +25,8 @@ var SPOTS = [
   {"name": "Enoden Fujisawa Station", "area": "Minami-Fujisawa", "lat": 35.33722, "lng": 139.48722, "desc": "Terminus of the Enoden at Minami-Fujisawa 21-1. The line opened from here in 1902 and survived a near-closure in the 1960s.", "anchor": "#spot-22"},
   {"name": "Gotenbe Park (Fujisawa Goten site)", "area": "Fujisawa Goten", "lat": 35.35028, "lng": 139.48, "desc": "Park in Fujisawa 2-chome named after Tokugawa Ieyasu's Fujisawa Goten palace, used by three shoguns and demolished after 1657.", "anchor": "#spot-23", "note": "Pin is at Gotenbe Park, beside the former palace grounds"},
   {"name": "Kugenuma Beach (birthplace of Japanese surfing)", "area": "Kugenuma Coast", "lat": 35.3198083, "lng": 139.4707936, "desc": "Beach in Kugenuma-Kaigan where US servicemen surfed from 1951 and local students learned longboarding in 1961, founding Japan's first surfers' club in 1962.", "anchor": "#spot-24", "note": "Pin is at Kugenuma Coast, the beach district"},
+  {"name": "Kugenuma Fushimi Inari Shrine", "area": "Kugenuma Coast", "lat": 35.320791, "lng": 139.463425, "desc": "Inari shrine at Kugenuma-Kaigan 5-11-17, founded in 1943 with a divided spirit from Kyoto Fushimi Inari Taisha.", "anchor": "#spot-26"},
+  {"name": "Boat Jizo of Oba (Fune Jizo)", "area": "Oba", "lat": 35.358138, "lng": 139.452758, "desc": "Boat-shaped Jizo at Oba-Joshita 5202-7, site of the folklore of the old woman and the fall of Oba Castle. Legend only — please be respectful and do not enter private land.", "anchor": "#spot-27"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
