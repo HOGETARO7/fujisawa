@@ -43,6 +43,8 @@ var SPOTS = [
   {"name": "Kawana Shimizu Yato", "area": "Kawana", "lat": 35.3330156, "lng": 139.4992764, "desc": "One of Fujisawa's three great yato valleys in Kawana, a citizen-chosen Landscape Best Ten satoyama with reed marsh, lotus fields and the 1894 Kawana Pond.", "anchor": "#spot-41", "note": "Pin is at the Kawana district; the valley lies in eastern Kawana"},
   {"name": "Kodama Shrine", "area": "Enoshima", "lat": 35.300611, "lng": 139.481083, "desc": "Shrine at Enoshima 1-4-3 enshrining general Kodama Gentaro, recognised in 1918 and built with Taiwanese cypress and Guanyin stone.", "anchor": "#spot-42"},
   {"name": "Utsumochi Shrine", "area": "Uchimodori", "lat": 35.392028, "lng": 139.421583, "desc": "Ancient shrine at Uchimodori 3012, listed in the Engishiki register of 927; its present Shinmei-style hall was rebuilt in 1926 after the Great Kanto Earthquake.", "anchor": "#spot-43"},
+  {"name": "Kodai Jingu (Karasumori Shrine)", "area": "Kugenuma Shinmei", "lat": 35.341667, "lng": 139.472917, "desc": "Shrine at Kugenuma Shinmei 2-11-5, founded in 832 by tradition, guardian of the Oba Mikuriya Ise estate, nicknamed the Crow Forest Shrine.", "anchor": "#spot-44"},
+  {"name": "Sakaeyu Shonankan (sento)", "area": "Kameino / Mutsuai", "lat": 35.384106, "lng": 139.471969, "desc": "Old-style sento at Kameino 1-10-13 heating groundwater with firewood; since 2023 also home to the Ofuro no Engawa Mutsuai Bunko community library.", "anchor": "#spot-45"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
