@@ -18,6 +18,8 @@ var SPOTS = [
   {"name": "Old Morgan House Garden", "area": "Daigiri", "lat": 35.35657, "lng": 139.495239, "desc": "Garden of architect J.H. Morgan's own 1931 house at Daigiri 1122, damaged by fires in 2007 and 2008; rebuilding is planned.", "anchor": "#spot-15"},
   {"name": "Nie Er Memorial Square", "area": "Kugenuma Coast", "lat": 35.317192, "lng": 139.468046, "desc": "Seaside memorial to Nie Er, composer of China's national anthem, who drowned at Kugenuma Coast in 1935. At Kugenuma-Kaigan 2-18-18.", "anchor": "#spot-16"},
   {"name": "Katase Suwa Shrine", "area": "Katase", "lat": 35.317111, "lng": 139.486115, "desc": "Shrine founded in 723 in Katase, said to be the oldest branch of Suwa Taisha in Japan.", "anchor": "#spot-17"},
+  {"name": "Katase-Enoshima Station", "area": "Katase Coast", "lat": 35.30889, "lng": 139.48333, "desc": "Odakyu terminus opened in 1929 at Katase-Kaigan 2-15-3, built like Ryugujo, the Dragon Palace.", "anchor": "#spot-18"},
+  {"name": "Old Kondo House", "area": "Kugenuma-Higashi", "lat": 35.332902, "lng": 139.489044, "desc": "1925 villa by Arata Endo, a Frank Lloyd Wright apprentice, at Kugenuma-Higashi 8-1. Saved by citizens and relocated in 1981.", "anchor": "#spot-19"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
