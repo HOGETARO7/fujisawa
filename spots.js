@@ -39,6 +39,8 @@ var SPOTS = [
   {"name": "Nishitomi Kaizuka Shell Mound", "area": "Nishitomi", "lat": 35.3524356, "lng": 139.4845861, "desc": "City-designated historic shell mound (Site No. 46) in Nishitomi near Yugyoji, excavated in at least seven campaigns.", "anchor": "#spot-37", "note": "Pin is at the Nishitomi district"},
   {"name": "Miyamae Goryo Shrine", "area": "Miyamae", "lat": 35.3373611, "lng": 139.5084167, "desc": "Shrine at Miyamae 560, founded in 940 according to tradition; mother shrine of sixteen Goryo shrines and home to the legend of Kamakura Gongoro Kagemasa.", "anchor": "#spot-38"},
   {"name": "Jinkoji Cave Tombs", "area": "Kawana", "lat": 35.330056, "lng": 139.497306, "desc": "Cave tomb cluster at Kawana 584, cut in the 7th-8th centuries, excavated in 1968 and designated a city historic site in 1977.", "anchor": "#spot-39"},
+  {"name": "Shimotsuchidana Suwanotana Site", "area": "Shimotsuchidana", "lat": 35.4062219, "lng": 139.4636656, "desc": "Multi-period site near the Hikiji River fork: Palaeolithic stone tools, a Yayoi settlement of some 70 pit dwellings, and 89,000 grains of carbonised ancient rice found in 2026.", "anchor": "#spot-40", "note": "Pin is at the Shimotsuchidana district; the site lies north of the Natsukari intersection"},
+  {"name": "Kawana Shimizu Yato", "area": "Kawana", "lat": 35.3330156, "lng": 139.4992764, "desc": "One of Fujisawa's three great yato valleys in Kawana, a citizen-chosen Landscape Best Ten satoyama with reed marsh, lotus fields and the 1894 Kawana Pond.", "anchor": "#spot-41", "note": "Pin is at the Kawana district; the valley lies in eastern Kawana"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
