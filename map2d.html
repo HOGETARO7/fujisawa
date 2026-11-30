@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ディープ藤沢 2Dマップ｜紹介スポットを地図で探す</title>
+<meta name="description" content="ディープ藤沢ガイドで紹介しているスポットを、藤沢市の地図の上にピンで表示。気になるピンをタップすると、その場所の紹介記事へ飛べます。">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root {
+    --ink: #243044;
+    --accent: #ff6b4a;
+    --accent2: #1f9d8f;
+    --sun: #ffb703;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP",
+      "Yu Gothic UI", "Yu Gothic", system-ui, sans-serif;
+    color: var(--ink);
+    background: #fff7ea;
+    display: flex; flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---------- header (compact: map stays the hero) ---------- */
+  header {
+    flex: none;
+    background: linear-gradient(92deg, #ff8a5c, #ff6b4a 45%, #ff4d6d);
+    color: #fff;
+    padding: 10px 14px;
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    box-shadow: 0 3px 12px rgba(255, 90, 60, 0.35);
+    z-index: 1000;
+  }
+  header .title { font-size: clamp(19px, 5.4vw, 26px); font-weight: 900; letter-spacing: .04em; line-height: 1.2; }
+  header .title small { display: block; font-size: clamp(11px, 3vw, 13px); font-weight: 700; opacity: .92; letter-spacing: .06em; }
+  header .spacer { flex: 1; }
+  .btnback {
+    display: inline-block; text-decoration: none;
+    background: rgba(255,255,255,.18); color: #fff; font-weight: 800;
+    font-size: clamp(12px, 3.4vw, 14px);
+    border-radius: 999px; padding: 9px 14px; border: 2px solid rgba(255,255,255,.75);
+    white-space: nowrap;
+  }
+
+  /* ---------- legend ---------- */
+  .legend {
+    flex: none; display: flex; gap: 8px; overflow-x: auto; padding: 8px 12px;
+    background: #fff; border-bottom: 2px solid #ffe3c2;
+    scrollbar-width: none;
+  }
+  .legend::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: none; display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13px; font-weight: 800; color: var(--ink);
+    background: #fff7ea; border: 2px solid #f1e2c8; border-radius: 999px; padding: 4px 12px 4px 8px;
+  }
+  .chip .dot { width: 14px; height: 14px; border-radius: 50%; border: 2.5px solid #fff; box-shadow: 0 0 0 1.5px rgba(0,0,0,.18); }
+
+  /* ---------- map ---------- */
+  #map { flex: 1; width: 100%; min-height: 0; background: #eaf4fb; }
+  .pin {
+    width: 30px; height: 30px; border-radius: 50% 50% 50% 4px;
+    transform: rotate(-45deg);
+    border: 3px solid #fff;
+    box-shadow: 0 3px 8px rgba(30, 40, 60, .35);
+  }
+
+  /* ---------- popup ---------- */
+  .leaflet-popup-content-wrapper { border-radius: 16px; }
+  .leaflet-popup-content { margin: 14px 16px; font-family: inherit; line-height: 1.6; }
+  .pop-ward {
+    display: inline-block; font-size: 11.5px; font-weight: 900; letter-spacing: .08em;
+    color: #fff; border-radius: 999px; padding: 1px 10px; margin-bottom: 6px;
+  }
+  .pop-name { font-size: 17px; font-weight: 900; color: var(--ink); line-height: 1.35; }
+  .pop-desc { font-size: 13.5px; color: #4a5568; margin-top: 5px; }
+  .pop-link {
+    display: inline-block; margin-top: 9px; text-decoration: none;
+    background: var(--accent); color: #fff; font-weight: 900; font-size: 13.5px;
+    border-radius: 999px; padding: 7px 14px;
+  }
+  .pop-note { font-size: 11.5px; color: #8a93a5; margin-top: 7px; }
+
+  footer {
+    flex: none; text-align: center; font-size: 11.5px; color: #98a0ae;
+    background: #fff; padding: 6px 10px; border-top: 2px solid #ffe3c2; line-height: 1.7;
+  }
+  footer a { color: var(--accent2); font-weight: 700; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="title">ディープ藤沢 2Dマップ<small>紹介スポットを地図で探そう</small></div>
+  <div class="spacer"></div>
+  <a class="btnback" href="index.html">← ガイドに戻る</a>
+</header>
+
+<div class="legend" id="legend"></div>
+
+<div id="map" aria-label="藤沢市のディープスポット地図"></div>
+
+<footer>
+  地図データ © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors ／ ピンの位置は公式情報・住所をもとに確認できたものだけを掲載しています。<br>
+  姉妹ページ： <a href="https://hogetaro7.github.io/fujioka-machi-map/">ディープ川崎ガイド</a> ・ <a href="index.html">ディープ藤沢ガイド</a>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="spots.js"></script>
+<script>
+  // エリアごとのピンの色（index.html と共通）
+  var AREA_COLORS = {
+    "藤沢宿": "#ff5252",
+    "藤沢宿・西富": "#ff7043",
+    "本町・白旗": "#ab47bc",
+    "長後": "#42a5f5",
+    "片瀬": "#1f9d8f",
+    "腰越（鎌倉市）": "#8d6e63",
+    "大庭": "#66bb6a",
+    "片瀬海岸": "#29b6f6",
+    "鵠沼": "#ec407a",
+    "片瀬・江の島": "#5c6bc0"
+  };
+
+  var map = L.map("map", { zoomControl: true });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+  // 凡例（エリアカラー）
+  var legend = document.getElementById("legend");
+  var seenAreas = {};
+  SPOTS.forEach(function (s) { seenAreas[s.area] = true; });
+  Object.keys(AREA_COLORS).forEach(function (area) {
+    if (!seenAreas[area]) return;
+    var chip = document.createElement("span");
+    chip.className = "chip";
+    chip.innerHTML = '<span class="dot" style="background:' + AREA_COLORS[area] + '"></span>' + area;
+    legend.appendChild(chip);
+  });
+  var countChip = document.createElement("span");
+  countChip.className = "chip";
+  countChip.textContent = "ピン " + SPOTS.length + " 件";
+  legend.appendChild(countChip);
+
+  var bounds = [];
+  SPOTS.forEach(function (s) {
+    var color = AREA_COLORS[s.area] || "#ff6b4a";
+    var icon = L.divIcon({
+      className: "",
+      html: '<div class="pin" style="background:' + color + '"></div>',
+      iconSize: [30, 30],
+      iconAnchor: [15, 28],
+      popupAnchor: [0, -26]
+    });
+    var pop =
+      '<span class="pop-ward" style="background:' + color + '">' + s.area + '</span>' +
+      '<div class="pop-name">' + s.name + '</div>' +
+      '<p class="pop-desc">' + s.desc + '</p>' +
+      '<a class="pop-link" href="index.html' + s.anchor + '">紹介記事を読む →</a>' +
+      (s.note ? '<p class="pop-note">' + s.note + '</p>' : '');
+    L.marker([s.lat, s.lng], { icon: icon }).addTo(map).bindPopup(pop, { maxWidth: 280 });
+    bounds.push([s.lat, s.lng]);
+  });
+
+  if (bounds.length) {
+    map.fitBounds(bounds, { padding: [26, 26] });
+  } else {
+    map.setView([35.34, 139.47], 11);
+  }
+</script>
+</body>
+</html>

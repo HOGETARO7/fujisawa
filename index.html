@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ディープ藤沢ガイド｜江の島だけじゃない、知る人ぞ知る藤沢の歩き方</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<meta name="description" content="ガイドブックの「次」に読みたい、ディープな藤沢の非公式ファンガイド。東海道五十三次・六番目の宿場町「藤沢宿」、敵味方を等しく弔う遊行寺の供養塔、義経の首洗井戸の伝説、日蓮の龍口法難の舞台・龍口寺、元の国使を弔う常立寺、腰越状の満福寺、戦国の土の城・大庭城址、働く漁港・片瀬漁港、文士が集った鵠沼の別荘地、空を走る懸垂式モノレール、そして五頭龍と天女の江の島誕生伝説まで、知る人ぞ知る藤沢を地元目線で紹介。">
+<style>
+  :root {
+    --bg: #fff7ea;
+    --ink: #243044;
+    --muted: #5d6a7f;
+    --card: #ffffff;
+    --card-border: #ffe0bd;
+    --accent: #ff6b4a;
+    --accent2: #1f9d8f;
+    --sun: #ffb703;
+    --radius: 18px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP",
+      "Yu Gothic UI", "Yu Gothic", system-ui, sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(700px 420px at 88% -5%, rgba(255, 183, 3, 0.20), transparent 60%),
+      radial-gradient(760px 520px at -12% 26%, rgba(31, 157, 143, 0.12), transparent 60%),
+      radial-gradient(900px 640px at 50% 112%, rgba(255, 107, 74, 0.12), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 40px 20px 64px; }
+
+  /* ---------- hero ---------- */
+  .hero { text-align: center; padding: 36px 0 10px; animation: rise .8s ease both; }
+  .hero .kicker {
+    display: inline-block; font-size: 13px; letter-spacing: .34em; color: #b23c17;
+    border: 2px solid rgba(255, 107, 74, 0.55); border-radius: 999px; padding: 4px 18px 4px 22px;
+    background: rgba(255, 107, 74, 0.08); font-weight: 800;
+  }
+  h1 {
+    font-size: clamp(34px, 8vw, 56px); font-weight: 900; letter-spacing: .05em; line-height: 1.3;
+    margin-top: 22px;
+  }
+  h1 .grad {
+    background: linear-gradient(90deg, var(--accent), #ff9f45 55%, var(--accent2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .tagline { font-size: clamp(16px, 4vw, 20px); font-weight: 800; margin-top: 12px; letter-spacing: .04em; }
+  .hero p.lead { color: var(--muted); font-size: 15.5px; max-width: 640px; margin: 14px auto 0; }
+
+  .sister-cta {
+    display: block; text-decoration: none; color: var(--ink);
+    margin: 30px auto 0; max-width: 680px; text-align: left;
+    background: linear-gradient(120deg, #e0f5f1, #d6efff 55%, #ffe9c9);
+    border: 3px solid #ffffff; border-radius: var(--radius); padding: 20px 26px;
+    box-shadow: 0 10px 24px rgba(31, 157, 143, 0.22);
+    transition: transform .25s ease, box-shadow .25s ease;
+  }
+  .sister-cta:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(31, 157, 143, 0.30); }
+  .sister-cta .m-eyebrow { font-size: 12.5px; letter-spacing: .22em; color: #14705f; font-weight: 800; }
+  .sister-cta .m-title { font-size: clamp(20px, 5vw, 25px); font-weight: 900; margin-top: 4px; }
+  .sister-cta .m-desc { color: var(--muted); font-size: 14.5px; margin-top: 4px; font-weight: 600; }
+  .sister-cta .m-go { color: #14705f; font-size: 14px; font-weight: 900; letter-spacing: .08em; }
+
+  /* ---------- embedded 2D map ---------- */
+  .map2d-embed {
+    margin: 16px auto 0; text-align: left; color: #243044;
+    background: #fff7ea; border: 3px solid #fff3d6; border-radius: var(--radius);
+    box-shadow: 0 10px 24px rgba(255, 130, 50, 0.30); overflow: hidden;
+  }
+  .map2d-embed .me-head {
+    display: flex; align-items: baseline; gap: 8px 12px; flex-wrap: wrap;
+    padding: 14px 18px 12px;
+    background: linear-gradient(120deg, #ffd166, #ff9f45 55%, #ff6b4a);
+  }
+  .map2d-embed .me-title { font-size: clamp(19px, 4.6vw, 24px); font-weight: 900; color: #40260d; }
+  .map2d-embed .me-note { font-size: 13px; font-weight: 600; color: #6b4423; }
+  .map2d-embed .me-open {
+    margin-left: auto; font-size: 13.5px; font-weight: 900; color: #b23c17;
+    text-decoration: none; white-space: nowrap;
+  }
+  .map2d-embed .me-legend {
+    display: flex; gap: 8px; overflow-x: auto; padding: 8px 12px;
+    background: #fff; border-bottom: 2px solid #ffe3c2; scrollbar-width: none;
+  }
+  .map2d-embed .me-legend::-webkit-scrollbar { display: none; }
+  .map2d-embed .chip {
+    flex: none; display: inline-flex; align-items: center; gap: 6px;
+    font-size: 12.5px; font-weight: 800; color: #243044;
+    background: #fff7ea; border: 2px solid #f1e2c8; border-radius: 999px; padding: 3px 11px 3px 8px;
+  }
+  .map2d-embed .chip .dot { width: 13px; height: 13px; border-radius: 50%; border: 2.5px solid #fff; box-shadow: 0 0 0 1.5px rgba(0,0,0,.18); }
+  #embed-map { width: 100%; height: 70vh; min-height: 420px; background: #eaf4fb; }
+  .map2d-embed .me-foot { font-size: 11.5px; color: #8a7a5f; padding: 7px 14px; background: #fff; line-height: 1.6; }
+  .pin {
+    width: 30px; height: 30px; border-radius: 50% 50% 50% 4px;
+    transform: rotate(-45deg);
+    border: 3px solid #fff;
+    box-shadow: 0 3px 8px rgba(30, 40, 60, .35);
+  }
+  .leaflet-popup-content-wrapper { border-radius: 16px; }
+  .leaflet-popup-content { margin: 14px 16px; line-height: 1.6; color: #243044; }
+  .pop-ward {
+    display: inline-block; font-size: 11.5px; font-weight: 900; letter-spacing: .08em;
+    color: #fff; border-radius: 999px; padding: 1px 10px; margin-bottom: 6px;
+  }
+  .pop-name { font-size: 17px; font-weight: 900; color: #243044; line-height: 1.35; }
+  .pop-desc { font-size: 13.5px; color: #4a5568; margin-top: 5px; }
+  .pop-link {
+    display: inline-block; margin-top: 9px; text-decoration: none;
+    background: #ff6b4a; color: #fff; font-weight: 900; font-size: 13.5px;
+    border-radius: 999px; padding: 7px 14px;
+  }
+  .pop-note { font-size: 11.5px; color: #8a93a5; margin-top: 7px; }
+
+  nav.toc {
+    display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 30px;
+  }
+  nav.toc a {
+    color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 800;
+    border: 2px solid var(--card-border); border-radius: 999px; padding: 6px 18px;
+    background: #fff; transition: background .2s ease, transform .2s ease;
+  }
+  nav.toc a:hover { background: #ffedd6; transform: translateY(-2px); }
+
+  /* ---------- sections ---------- */
+  section.block { margin-top: 54px; animation: rise .8s ease both; }
+  section.block h2 {
+    font-size: clamp(21px, 5vw, 26px); font-weight: 900; letter-spacing: .06em;
+    display: flex; align-items: center; gap: 12px; margin-bottom: 8px;
+  }
+  section.block h2::after {
+    content: ""; flex: 1; height: 2px;
+    background: linear-gradient(90deg, rgba(255, 107, 74, 0.55), transparent);
+  }
+  section.block .sec-lead { color: var(--muted); font-size: 15px; margin-bottom: 20px; }
+
+  .panel {
+    background: var(--card); border: 2px solid var(--card-border); border-radius: var(--radius);
+    padding: 26px;
+    box-shadow: 0 10px 24px rgba(255, 150, 60, 0.14);
+  }
+  .panel p + p { margin-top: 12px; }
+  .src { color: var(--muted); font-size: 12.5px; margin-top: 14px; }
+  .src a, .panel a, footer a { color: var(--accent2); }
+
+  /* ---------- spots ---------- */
+  .group-title {
+    font-size: 17px; font-weight: 900; letter-spacing: .08em; color: #b23c17;
+    margin: 30px 0 14px; display: flex; align-items: center; gap: 10px;
+  }
+  .group-title:first-of-type { margin-top: 4px; }
+  .group-title::before {
+    content: ""; width: 9px; height: 9px; border-radius: 3px;
+    background: linear-gradient(135deg, var(--accent), var(--sun));
+    flex: none;
+  }
+  .spots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .spot {
+    background: var(--card); border: 2px solid var(--card-border); border-radius: var(--radius);
+    padding: 0;
+    box-shadow: 0 10px 22px rgba(255, 150, 60, 0.14);
+    transition: transform .25s ease, box-shadow .25s ease;
+    scroll-margin-top: 16px;
+  }
+  .spot:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(255, 150, 60, 0.22); }
+
+  /* ---------- accordion ---------- */
+  .spot-acc { display: block; }
+  .spot-head {
+    display: block; list-style: none; cursor: pointer; position: relative;
+    padding: 20px 52px 20px 22px; border-radius: var(--radius);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .spot-head::-webkit-details-marker { display: none; }
+  .spot-head::marker { content: none; }
+  .spot-head::after {
+    content: "＋"; position: absolute; right: 16px; top: 18px;
+    width: 30px; height: 30px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 17px; font-weight: 900; line-height: 1; color: #40260d;
+    background: linear-gradient(135deg, #ffd166, #ff9f45);
+    box-shadow: 0 4px 10px rgba(255, 140, 50, 0.35);
+  }
+  .spot-acc[open ] .spot-head::after { content: "−"; }
+  .spot-head:hover { background: rgba(255, 159, 69, 0.07); }
+  .spot-head:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .spot-head:has(.thumb) { padding-right: 112px; min-height: 152px; }
+  .spot-head .thumb {
+    position: absolute; right: 16px; top: 56px;
+    width: 84px; height: 84px; object-fit: cover;
+    border-radius: 12px; border: 2px solid var(--card-border);
+    box-shadow: 0 6px 16px rgba(120, 70, 20, 0.25);
+  }
+  .spot-head .teaser {
+    margin-top: 7px; font-size: 13.5px; font-weight: 700; line-height: 1.6;
+    color: #e05a2b;
+  }
+  .spot-body .body-img {
+    display: block; width: 100%; height: 220px; object-fit: cover;
+    border-radius: 14px; margin: 2px 0 14px;
+    border: 2px solid var(--card-border);
+  }
+  .spot-body { padding: 0 22px 22px; }
+  .spot-body p:first-child { margin-top: 0; }
+  .spot .ward {
+    display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: .08em;
+    color: #14705f; border: 2px solid rgba(31, 157, 143, 0.45);
+    background: rgba(31, 157, 143, 0.08); border-radius: 999px; padding: 1px 12px; margin-bottom: 10px;
+  }
+  .spot h3 { font-size: 17.5px; font-weight: 900; line-height: 1.45; }
+  .spot p { color: var(--muted); font-size: 14.5px; margin-top: 6px; line-height: 1.75; }
+  .spot p.src-line { font-size: 12.5px; color: #98a0ae; margin-top: 10px; }
+
+  /* ---------- legends ---------- */
+  .legend-note {
+    border-color: rgba(255, 107, 74, 0.45);
+    background: #fff3e4;
+    margin-bottom: 20px;
+  }
+  .legend-note p { font-size: 14.5px; }
+  .legend-note strong { color: #b23c17; }
+
+  footer {
+    text-align: center; color: #98a0ae; font-size: 12.5px; margin-top: 60px;
+    letter-spacing: .04em; line-height: 2;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(18px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+  @media (max-width: 640px) {
+    .spots { grid-template-columns: 1fr; }
+    .wrap { padding: 28px 16px 52px; }
+    .panel { padding: 22px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="kicker">DEEP FUJISAWA GUIDE</span>
+    <h1><span class="grad">ディープ藤沢</span>へ、ようこそ。</h1>
+    <p class="tagline">江の島だけじゃない。藤沢には、1300年の層がある。</p>
+    <p class="lead">東海道六番目の宿場町、敵も味方も弔った時宗の総本山、義経の首にまつわる伝説、元の国使を弔い続ける寺、戦国の土の城、文士が集った別荘地。観光地の看板のひとつ奥にある藤沢を、地元目線で集めました。</p>
+
+    <div class="map2d-embed" id="map2d">
+      <div class="me-head">
+        <span class="me-title">🗺️ ディープ藤沢 2Dマップ</span>
+        <span class="me-note">紹介スポットを地図のピンで探せます。気になるピンをタップすると、その場所の記事へひとっ飛び。</span>
+        <a class="me-open" href="map2d.html">2Dマップを大きく開く →</a>
+      </div>
+      <div class="me-legend" id="embed-legend"></div>
+      <div id="embed-map" aria-label="藤沢市のディープスポット地図"></div>
+      <p class="me-foot">地図データ © OpenStreetMap contributors ／ ピンの位置は公式情報・住所をもとに確認できたものだけを掲載しています。</p>
+    </div>
+
+    <a class="sister-cta" href="https://hogetaro7.github.io/fujioka-machi-map/">
+      <div class="m-eyebrow">SISTER PAGE</div>
+      <div class="m-title">ディープ川崎ガイド</div>
+      <p class="m-desc">姉妹ページ。池上町の焼肉、溝の口の飲み屋横丁、登戸研究所、夢見ヶ崎の伝説まで、知る人ぞ知る川崎を集めたガイドです。</p>
+      <span class="m-go">川崎版を開く →</span>
+    </a>
+
+    <nav class="toc">
+      <a href="#map2d">2Dマップ</a>
+      <a href="#deep">ディープスポット</a>
+      <a href="#legends">伝説と怪談</a>
+    </nav>
+  </header>
+
+  <section class="block" id="deep">
+    <h2>ディープスポット</h2>
+    <p class="sec-lead">定番の観光案内の、ひとつ奥。固有の物語がある場所だけを厳選しました。カードをタップすると紹介文が開きます。</p>
+
+    <h3 class="group-title">刻む ― 宿場と街道の記憶</h3>
+    <div class="spots">
+      <article class="spot" id="spot-1">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">藤沢宿</span>
+            <h3>藤沢宿 ― 東海道五十三次・六番目の宿場</h3>
+            <p class="teaser">江戸から六つ目の宿場。遊行寺の門前と街道が交わる、旅の結節点だった。</p>
+            <img class="thumb" src="assets/img/fujisawa-shuku.webp" alt="東海道・藤沢宿の街道と旅人のイラスト">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/fujisawa-shuku.webp" alt="藤沢宿の町並みと遊行寺橋（イラスト）">
+            <p>東海道五十三次で江戸から6番目の宿場町。1601年の駅制で整えられ、江戸方見付から京方見付まで約1.3kmに3つの町が連なった。遊行寺橋のたもとには幕府の法令を掲げる高札場があり、江の島道や大山道への分岐点として旅人が行き交った。今はふじさわ宿交流館が散策の拠点になっている。</p>
+            <p class="src-line">出典：ふじさわ宿交流館／観光かながわNOW</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-2">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">藤沢宿・西富</span>
+            <h3>遊行寺 ― 時宗総本山と「敵味方供養」</h3>
+            <p class="teaser">敵も味方も等しく弔う。時宗総本山に残る、600年前の供養塔。</p>
+            <img class="thumb" src="assets/img/yugyoji.webp" alt="遊行寺の本堂と供養塔のイラスト">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/yugyoji.webp" alt="遊行寺の境内と敵味方供養塔（イラスト）">
+            <p>時宗の総本山・清浄光寺、通称遊行寺。1325年、4代遊行上人・呑海が開いた。境内には1418年建立の「怨親平等碑」――敵味方供養塔が残る。上杉禅秀の乱の死者を、敵味方の別なく弔った石塔だ。勝者も敗者も等しく供養する時宗の精神を、今に伝えている。</p>
+            <p class="src-line">出典：コトバンク（世界大百科事典ほか）</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-3">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">本町・白旗</span>
+            <h3>白旗神社 ― 義経を祀る宿場の鎮守</h3>
+            <p class="teaser">祭神は源義経。宿場の鎮守に、悲運の英雄が合祀された理由とは。</p>
+          </summary>
+          <div class="spot-body">
+            <p>藤沢宿・坂戸町の総鎮守だった古社。もとは寒川神社の祭神を祀る寒川神社だったが、義経の首がこの地に葬られたという伝承から、1249年に源義経を合祀したと伝わる。近くには「伝・源義経首洗井戸」と首塚が残り、毎年6月13日には源義経公鎮霊祭が行われる。</p>
+            <p class="src-line">出典：Wikipedia／藤沢市教育文化センター</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-4">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">長後</span>
+            <h3>長後 ― 大山道と八王子街道が交わった宿場町</h3>
+            <p class="teaser">街道が交わる場所に宿ができた。藤沢の北の玄関口の、もう一つの顔。</p>
+          </summary>
+          <div class="spot-body">
+            <p>藤沢市の北端、江戸時代には大山街道と滝山街道（八王子街道）が交わる交通の要衝で、宿場町として店や宿が並んだ。旧藪鼻宿の面影を残す商店街には長後天満宮や道祖神が点在し、地名は鎌倉時代の渋谷庄司重田入道・長後坊に由来するともいわれる。市内で最も北にある長後駅が、今の玄関口だ。</p>
+            <p class="src-line">出典：藤沢地名の会／藤沢市</p>
+          </div>
+        </details>
+      </article>
+    </div>
+
+    <h3 class="group-title">掘る ― 鎌倉に隣り合う中世の層</h3>
+    <div class="spots">
+      <article class="spot" id="spot-5">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">片瀬</span>
+            <h3>龍口寺 ― 龍口法難の霊跡</h3>
+            <p class="teaser">処刑の瞬間、江の島の方角から光が飛んだ。日蓮の命を救った奇跡の地。</p>
+            <img class="thumb" src="assets/img/ryukoji.webp" alt="龍口寺の五重塔と光の玉のイラスト">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/ryukoji.webp" alt="龍口寺の五重塔と江の島の方角から飛ぶ光（イラスト）">
+            <p>片瀬の龍口刑場跡に建つ日蓮宗の霊跡本山。1271年9月、日蓮がここで斬首されそうになったが、江の島の方角から満月のような光が飛び来て刑は中止になったと伝わる「龍口法難」の舞台だ。1337年に弟子の日法が堂を建てたのが始まり。故事にちなむ「難除けの牡丹餅」でも知られる。</p>
+            <p class="src-line">出典：龍口寺公式サイト／Wikipedia</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-6">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">片瀬</span>
+            <h3>常立寺 ― 元の使者を弔う寺</h3>
+            <p class="teaser">750年前の元の使者を、今はモンゴルの力士たちが弔いに訪れる。</p>
+          </summary>
+          <div class="spot-body">
+            <p>龍口寺に隣り合う日蓮宗の寺。1275年、元（モンゴル）の国使・杜世忠ら5人が龍ノ口で処刑され、この地に葬られた。境内にある元使塚の五輪塔には、モンゴルで英雄の色とされる青い布が巻かれている。相撲の藤沢巡業の折にはモンゴル出身力士が供養に訪れるのが習わしだ。枝垂れ梅の名所でもある。</p>
+            <p class="src-line">出典：Wikipedia／nippon.com</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-7">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">腰越（鎌倉市）</span>
+            <h3>満福寺 ― 義経の「腰越状」</h3>
+            <p class="teaser">鎌倉に入れなかった義経が書いた、届かなかった手紙の下書きが残る。</p>
+          </summary>
+          <div class="spot-body">
+            <p>お隣・鎌倉市腰越の古寺。1185年、平家を滅ぼした源義経は兄・頼朝の怒りを買い、鎌倉入りを止められてこの寺に滞在し、無実を訴える「腰越状」を書いたと伝わる。下書きとされる書状が今も残る。ただし手紙の真偽や、義経が本当に腰越に留められたかは、研究者の間でも議論が続いている。</p>
+            <p class="src-line">出典：Wikipedia／nippon.com</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-8">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">大庭</span>
+            <h3>大庭城址公園 ― 戦国の「土の城」</h3>
+            <p class="teaser">天守はない。それでも空堀と土塁が語る、戦国の城の姿。</p>
+          </summary>
+          <div class="spot-body">
+            <p>藤沢市内に残る唯一の城跡で、2021年に市指定史跡となった。15世紀末に扇谷上杉氏が築き、築城の名手・太田道灌が修築したが、1512年に北条早雲に攻め落とされた。今は城址公園として整備され、大規模な空堀と土塁が当時のまま残る。周辺には駒寄・裏門・二番構など、城にちなむ地名も多い。</p>
+            <p class="src-line">出典：藤沢市</p>
+          </div>
+        </details>
+      </article>
+    </div>
+
+    <h3 class="group-title">巡る ― 海・文学・空の鉄道</h3>
+    <div class="spots">
+      <article class="spot" id="spot-9">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">片瀬海岸</span>
+            <h3>片瀬漁港 ― 観光地の隣の働く港</h3>
+            <p class="teaser">ビーチの喧騒のすぐ隣で、定置網の船が今日も魚を揚げる。</p>
+          </summary>
+          <div class="spot-body">
+            <p>境川の河口に隣接する第1種漁港。観光地・江の島の玄関口のすぐ隣にありながら、今も現役の漁業の港だ。主力は江の島沖の大型定置網で、漁獲金額の約85%を占めるという。水揚げはしらすやアジ、サバのほか、「江の島カマス」は県のブランド認定を受けた地域の代表格だ。</p>
+            <p class="src-line">出典：Wikipedia／水産庁「浜の活力再生プラン」</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-10">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">鵠沼</span>
+            <h3>鵠沼 ― 文士が集った別荘地と「東屋」</h3>
+            <p class="teaser">『白樺』はここで生まれ、芥川も逗留した。幻の文士宿「東屋」の物語。</p>
+          </summary>
+          <div class="spot-body">
+            <p>鵠沼海岸の旅館・東屋は、文人に愛された「文士宿」。日本初の大型別荘分譲地といわれる鵠沼海岸別荘地の中心だった。1907年、志賀直哉と武者小路実篤が『白樺』の発刊を相談し、1926年には芥川龍之介も逗留した。建物は失われたが、鵠沼海岸二丁目に「東屋の跡」の記念碑が残る。</p>
+            <p class="src-line">出典：Wikipedia「旅館東屋」</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-11">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">片瀬</span>
+            <h3>湘南モノレール ― 空を走る懸垂式</h3>
+            <p class="teaser">レールの下にぶら下がって走る。世界でも珍しい懸垂式の通勤電車。</p>
+            <img class="thumb" src="assets/img/shonan-monorail.webp" alt="懸垂式モノレールが住宅地の上を走るイラスト">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/shonan-monorail.webp" alt="湘南モノレールの懸垂式車両（イラスト）">
+            <p>大船と湘南江の島を結ぶ6.6kmの懸垂式モノレール。車両がレールにぶら下がるサフェージュ式は、実用線では世界的にも珍しい。1970年に部分開業し、翌1971年に全線が開通した。片瀬山トンネルを抜けた先の終点・湘南江の島駅は、龍口寺や常立寺の最寄り駅だ。</p>
+            <p class="src-line">出典：マイナビニュース／湘南モノレール公式</p>
+          </div>
+        </details>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="legends">
+    <h2>伝説と怪談</h2>
+    <p class="sec-lead">藤沢に語り継がれる、少しだけ背筋の伸びる話。あくまで「言い伝え」としてお楽しみください。</p>
+    <div class="panel legend-note">
+      <p><strong>このコーナーの約束ごと</strong>：ここで紹介するのは、言い伝えや民間伝承として語られてきた話であり、いずれも事実として確認されたものではありません。<strong>私有地や立入禁止区域には絶対に入らないでください。</strong>夜間に騒ぐなど近隣の迷惑になる行為も厳禁です。供養のための場所では、静かに敬意を持って接してください。</p>
+    </div>
+    <div class="spots">
+      <article class="spot" id="spot-12">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">本町・白旗</span>
+            <h3>義経の首と金色の亀 ― 白旗の首塚伝説</h3>
+            <p class="teaser">首は亀の背に乗って川を遡った。藤沢だけに残る、義経の「死後」の伝説。</p>
+          </summary>
+          <div class="spot-body">
+            <p>言い伝えでは、腰越で首実検を終えた義経の首は、境川を遡って金色の亀の背に乗り、白旗の川辺に流れ着いた。里人が首を洗い清めたとされる「首洗井戸」と首塚が今も残る。江戸時代の郷土史『我がすむ里』に記された話だが、『吾妻鏡』など史書にこの伝説の記録はない。</p>
+            <p class="src-line">出典：藤沢市教育文化センター</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-13">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">片瀬・江の島</span>
+            <h3>五頭龍と天女 ― 江の島誕生の縁起</h3>
+            <p class="teaser">荒ぶる龍は、天女に恋して守り神になった。江の島誕生の縁起絵巻。</p>
+          </summary>
+          <div class="spot-body">
+            <p>『江島縁起』に伝わる江の島誕生の物語。深沢の湖に棲み、人々を苦しめた五つの頭の龍。海が隆起して江の島が現れ天女が降り立つと、龍は恋をし、悪行を捨てて人々を守る神になったという。龍はやがて山となり島を見守ったとされ、片瀬の「龍口」の地名もこの伝説と結びつけて語られる。</p>
+            <p class="src-line">出典：藤沢市観光公式／江島神社</p>
+          </div>
+        </details>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    このページは藤沢市の非公式ファンガイドです。観光施設の営業時間・料金などの最新情報は、各施設および<a href="https://www.city.fujisawa.kanagawa.jp/" target="_blank" rel="noopener">藤沢市公式サイト</a>でご確認ください。<br>
+    姉妹ページ： <a href="https://hogetaro7.github.io/fujioka-machi-map/">ディープ川崎ガイド</a><br>
+    最終更新日：2026年11月30日
+  </footer>
+
+</div>
+<script>
+(function () {
+  function openFromHash() {
+    var id = location.hash.replace("#", "");
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el) return;
+    var d = el.querySelector("details.spot-acc");
+    if (d) d.open = true;
+  }
+  window.addEventListener("hashchange", openFromHash);
+  openFromHash();
+})();
+</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="spots.js"></script>
+<script>
+(function () {
+  if (typeof L === "undefined" || typeof SPOTS === "undefined") return;
+  // エリアごとのピンの色（map2d.html と共通）
+  var AREA_COLORS = {
+    "藤沢宿": "#ff5252",
+    "藤沢宿・西富": "#ff7043",
+    "本町・白旗": "#ab47bc",
+    "長後": "#42a5f5",
+    "片瀬": "#1f9d8f",
+    "腰越（鎌倉市）": "#8d6e63",
+    "大庭": "#66bb6a",
+    "片瀬海岸": "#29b6f6",
+    "鵠沼": "#ec407a",
+    "片瀬・江の島": "#5c6bc0"
+  };
+
+  var map = L.map("embed-map", { scrollWheelZoom: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+  // ページスクロールと干渉しないよう、クリックしたときだけホイールズームを有効化
+  map.on("click", function () { map.scrollWheelZoom.enable(); });
+  map.on("mouseout", function () { map.scrollWheelZoom.disable(); });
+
+  // 凡例（エリアカラー）
+  var legend = document.getElementById("embed-legend");
+  var seenAreas = {};
+  SPOTS.forEach(function (s) { seenAreas[s.area] = true; });
+  Object.keys(AREA_COLORS).forEach(function (area) {
+    if (!seenAreas[area]) return;
+    var chip = document.createElement("span");
+    chip.className = "chip";
+    chip.innerHTML = '<span class="dot" style="background:' + AREA_COLORS[area] + '"></span>' + area;
+    legend.appendChild(chip);
+  });
+  var countChip = document.createElement("span");
+  countChip.className = "chip";
+  countChip.textContent = "ピン " + SPOTS.length + " 件";
+  legend.appendChild(countChip);
+
+  var bounds = [];
+  SPOTS.forEach(function (s) {
+    var color = AREA_COLORS[s.area] || "#ff6b4a";
+    var icon = L.divIcon({
+      className: "",
+      html: '<div class="pin" style="background:' + color + '"></div>',
+      iconSize: [30, 30],
+      iconAnchor: [15, 28],
+      popupAnchor: [0, -26]
+    });
+    var pop =
+      '<span class="pop-ward" style="background:' + color + '">' + s.area + '</span>' +
+      '<div class="pop-name">' + s.name + '</div>' +
+      '<p class="pop-desc">' + s.desc + '</p>' +
+      '<a class="pop-link" href="' + s.anchor + '">紹介記事を読む →</a>' +
+      (s.note ? '<p class="pop-note">' + s.note + '</p>' : '');
+    L.marker([s.lat, s.lng], { icon: icon }).addTo(map).bindPopup(pop, { maxWidth: 280 });
+    bounds.push([s.lat, s.lng]);
+  });
+
+  if (bounds.length) {
+    map.fitBounds(bounds, { padding: [26, 26] });
+  } else {
+    map.setView([35.34, 139.47], 11);
+  }
+})();
+</script>
+</body>
+</html>
