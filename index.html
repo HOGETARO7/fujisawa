@@ -204,10 +204,10 @@
   .spot-acc[open ] .spot-head::after { content: "−"; }
   .spot-head:hover { background: rgba(255, 159, 69, 0.07); }
   .spot-head:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-  .spot-head:has(.thumb) { padding-right: 112px; min-height: 152px; }
+  .spot-head:has(.thumb) { padding-right: 116px; min-height: 152px; }
   .spot-head .thumb {
     position: absolute; right: 16px; top: 56px;
-    width: 92px; height: 92px; object-fit: cover;
+    width: 96px; height: 96px; object-fit: cover;
     border-radius: 14px; border: 2px solid var(--card-border);
     box-shadow: 0 6px 16px rgba(120, 70, 20, 0.25);
   }
@@ -750,6 +750,38 @@
           </div>
         </details>
       </article>
+
+      <article class="spot" id="spot-36">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">Ishikawa / Mutsuai</span>
+            <h3>Minami-Kajiyama — The Ancient Village Under the New Town</h3>
+            <p class="teaser">Eight years of digging under a future suburb uncovered one of the city's biggest ancient villages.</p>
+            <img class="thumb" src="assets/img/minami-kajiyama.webp" alt="Illustration of an ancient pit-dwelling village and excavation trenches on a plateau above the Hikiji River">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/minami-kajiyama.webp" alt="Minami-Kajiyama ancient settlement site (illustration)">
+            <p>On a plateau about 35 metres high west of the Hikiji River in Ishikawa, Mutsuai, lies one of Fujisawa's largest ancient settlement sites. Ahead of a land-readjustment project, the city Board of Education excavated some 50,000 square metres over eight years from 1984, uncovering many pit dwellings and a wealth of artefacts. The site is quiet housing now — the village survives in shelf after shelf of excavation reports.</p>
+            <p class="src-line">Source: Fujisawa City cultural property hiking course "Ishikawa &amp; Minami-Kajiyama" / Fujisawa City Board of Education excavation reports</p>
+          </div>
+        </details>
+      </article>
+
+      <article class="spot" id="spot-37">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">Nishitomi</span>
+            <h3>Nishitomi Kaizuka — The Shell Mound by the Temple Town</h3>
+            <p class="teaser">A mound of discarded shells near Yugyoji has been dug seven times — and still guards its layers.</p>
+            <img class="thumb" src="assets/img/nishitomi-kaizuka.webp" alt="Illustration of a shell mound cross-section with layers of shells near an old temple town">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/nishitomi-kaizuka.webp" alt="Nishitomi Kaizuka shell mound (illustration)">
+            <p>In Nishitomi, a short walk from Yugyoji Temple, a shell mound left by ancient coastal people is protected as a city-designated historic site, catalogued as Site No. 46. Archaeologists keep coming back: excavation reports had reached a seventh campaign by 2013, and the city's cultural properties committee still reviews trial digs there today. Few visitors to the old post town ever notice this far older layer of Fujisawa underfoot.</p>
+            <p class="src-line">Source: Fujisawa City Cultural Properties Committee records / Nishitomi Kaizuka (Site No. 46) excavation reports</p>
+          </div>
+        </details>
+      </article>
     </div>
   </section>
 
@@ -905,7 +937,9 @@
     "Endo": "#c62828",
     "Enoshima": "#3949ab",
     "Muraoka-Higashi": "#6a1b9a",
-    "Shonandai": "#00695c"
+    "Shonandai": "#00695c",
+    "Ishikawa / Mutsuai": "#7cb342",
+    "Nishitomi": "#d81b60"
   };
 
   var map = L.map("embed-map", { scrollWheelZoom: false });
