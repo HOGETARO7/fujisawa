@@ -35,6 +35,8 @@ var SPOTS = [
   {"name": "Muraoka Castle Ruins Park", "area": "Muraoka-Higashi", "lat": 35.344562, "lng": 139.507734, "desc": "Park at Muraoka-Higashi 3-28 on the hill told to be Taira no Yoshifumi's residence, with a 1932 castle-site monument.", "anchor": "#spot-33"},
   {"name": "Saba Shrine (Imada)", "area": "Shonandai", "lat": 35.3968347, "lng": 139.4746372, "desc": "Shrine at Shonandai 7-201, founded in 1702, one of twelve Saba shrines along the Sakai River enshrining Minamoto no Yoshitomo.", "anchor": "#spot-34"},
   {"name": "Benkei-zuka Mound", "area": "Honcho / Shirahata", "lat": 35.34683, "lng": 139.481162, "desc": "Mound in Fujisawahoncho 4-5-21 where, in folklore, Benkei's spirit flew after Yoshitsune. Legend only — please be respectful and do not enter private land.", "anchor": "#spot-35"},
+  {"name": "Minami-Kajiyama Site", "area": "Ishikawa / Mutsuai", "lat": 35.3836114, "lng": 139.4517558, "desc": "One of Fujisawa's largest ancient settlement sites, excavated over eight years from 1984 across some 50,000 square metres on a plateau west of the Hikiji River.", "anchor": "#spot-36", "note": "Pin is at the Ishikawa district; the excavated site is now a residential area"},
+  {"name": "Nishitomi Kaizuka Shell Mound", "area": "Nishitomi", "lat": 35.3524356, "lng": 139.4845861, "desc": "City-designated historic shell mound (Site No. 46) in Nishitomi near Yugyoji, excavated in at least seven campaigns.", "anchor": "#spot-37", "note": "Pin is at the Nishitomi district"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
