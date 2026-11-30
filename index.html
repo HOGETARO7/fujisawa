@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ディープ藤沢ガイド｜江の島だけじゃない、知る人ぞ知る藤沢の歩き方</title>
+<title>Deep Fujisawa Guide | Beyond Enoshima: Hidden Fujisawa</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <meta name="description" content="ガイドブックの「次」に読みたい、ディープな藤沢の非公式ファンガイド。東海道五十三次・六番目の宿場町「藤沢宿」、敵味方を等しく弔う遊行寺の供養塔、義経の首洗井戸の伝説、日蓮の龍口法難の舞台・龍口寺、元の国使を弔う常立寺、腰越状の満福寺、戦国の土の城・大庭城址、働く漁港・片瀬漁港、文士が集った鵠沼の別荘地、空を走る懸垂式モノレール、そして五頭龍と天女の江の島誕生伝説まで、知る人ぞ知る藤沢を地元目線で紹介。">
 <style>
@@ -16,7 +16,7 @@
     --accent: #ff6b4a;
     --accent2: #1f9d8f;
     --sun: #ffb703;
-    --radius: 18px;
+    --radius: 20px;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
@@ -250,53 +250,53 @@
 
   <header class="hero">
     <span class="kicker">DEEP FUJISAWA GUIDE</span>
-    <h1><span class="grad">ディープ藤沢</span>へ、ようこそ。</h1>
-    <p class="tagline">江の島だけじゃない。藤沢には、1300年の層がある。</p>
-    <p class="lead">東海道六番目の宿場町、敵も味方も弔った時宗の総本山、義経の首にまつわる伝説、元の国使を弔い続ける寺、戦国の土の城、文士が集った別荘地。観光地の看板のひとつ奥にある藤沢を、地元目線で集めました。</p>
+    <h1>Welcome to <span class="grad">Deep Fujisawa</span>.</h1>
+    <p class="tagline">More than Enoshima. Fujisawa has 1,300 years of layers.</p>
+    <p class="lead">A Tokaido post town, a temple that mourned friend and foe alike, legends around Yoshitsune, a temple still honoring Mongol envoys, an earthen Sengoku castle, and a villa district loved by writers. This is Fujisawa one step behind the tourist signs.</p>
 
     <div class="map2d-embed" id="map2d">
       <div class="me-head">
-        <span class="me-title">🗺️ ディープ藤沢 2Dマップ</span>
-        <span class="me-note">紹介スポットを地図のピンで探せます。気になるピンをタップすると、その場所の記事へひとっ飛び。</span>
-        <a class="me-open" href="map2d.html">2Dマップを大きく開く →</a>
+        <span class="me-title">🗺️ Deep Fujisawa 2D Map</span>
+        <span class="me-note">Find every spot by its pin. Tap a pin to jump straight to its story.</span>
+        <a class="me-open" href="map2d.html">Open the full 2D map →</a>
       </div>
       <div class="me-legend" id="embed-legend"></div>
       <div id="embed-map" aria-label="藤沢市のディープスポット地図"></div>
-      <p class="me-foot">地図データ © OpenStreetMap contributors ／ ピンの位置は公式情報・住所をもとに確認できたものだけを掲載しています。</p>
+      <p class="me-foot">Map data © OpenStreetMap contributors / Pins are placed only where the location was verified from official information or an address.</p>
     </div>
 
     <a class="sister-cta" href="https://hogetaro7.github.io/fujioka-machi-map/">
       <div class="m-eyebrow">SISTER PAGE</div>
-      <div class="m-title">ディープ川崎ガイド</div>
-      <p class="m-desc">姉妹ページ。池上町の焼肉、溝の口の飲み屋横丁、登戸研究所、夢見ヶ崎の伝説まで、知る人ぞ知る川崎を集めたガイドです。</p>
-      <span class="m-go">川崎版を開く →</span>
+      <div class="m-title">Deep Kawasaki Guide</div>
+      <p class="m-desc">Our sister page: yakiniku in Ikegami-cho, bar alleys in Mizonokuchi, the Noborito laboratory, and the legends of Yumemigasaki — Kawasaki for those in the know.</p>
+      <span class="m-go">Open the Kawasaki guide →</span>
     </a>
 
     <nav class="toc">
-      <a href="#map2d">2Dマップ</a>
-      <a href="#deep">ディープスポット</a>
-      <a href="#legends">伝説と怪談</a>
+      <a href="#map2d">2D Map</a>
+      <a href="#deep">Deep Spots</a>
+      <a href="#legends">Legends &amp; Ghost Tales</a>
     </nav>
   </header>
 
   <section class="block" id="deep">
-    <h2>ディープスポット</h2>
-    <p class="sec-lead">定番の観光案内の、ひとつ奥。固有の物語がある場所だけを厳選しました。カードをタップすると紹介文が開きます。</p>
+    <h2>Deep Spots</h2>
+    <p class="sec-lead">One step behind the standard sightseeing route. Only places with a story of their own. Tap a card to open it.</p>
 
-    <h3 class="group-title">刻む ― 宿場と街道の記憶</h3>
+    <h3 class="group-title">Carved in Stone — Post Towns &amp; Old Highways</h3>
     <div class="spots">
       <article class="spot" id="spot-1">
         <details class="spot-acc">
           <summary class="spot-head">
             <span class="ward">藤沢宿</span>
-            <h3>藤沢宿 ― 東海道五十三次・六番目の宿場</h3>
-            <p class="teaser">江戸から六つ目の宿場。遊行寺の門前と街道が交わる、旅の結節点だった。</p>
+            <h3>Fujisawa-juku — Sixth Post Town on the Tokaido</h3>
+            <p class="teaser">Six stops from Edo, where the highway met a great temple gate — every traveler passed through here.</p>
             <img class="thumb" src="assets/img/fujisawa-shuku.webp" alt="東海道・藤沢宿の街道と旅人のイラスト">
           </summary>
           <div class="spot-body">
             <img class="body-img" src="assets/img/fujisawa-shuku.webp" alt="藤沢宿の町並みと遊行寺橋（イラスト）">
-            <p>東海道五十三次で江戸から6番目の宿場町。1601年の駅制で整えられ、江戸方見付から京方見付まで約1.3kmに3つの町が連なった。遊行寺橋のたもとには幕府の法令を掲げる高札場があり、江の島道や大山道への分岐点として旅人が行き交った。今はふじさわ宿交流館が散策の拠点になっている。</p>
-            <p class="src-line">出典：ふじさわ宿交流館／観光かながわNOW</p>
+            <p>Fujisawa-juku was the sixth post town from Edo on the Tokaido, laid out under the 1601 station system. Three neighborhoods stretched about 1.3 km between its Edo-side and Kyoto-side gates. By Yugyoji Bridge stood the official notice board, and roads to Enoshima and Mt. Oyama branched off here. Today the Fujisawa-shuku Exchange Hall is the base for walking the old town.</p>
+            <p class="src-line">Source: Fujisawa-shuku Exchange Hall / Kanagawa Tourism</p>
           </div>
         </details>
       </article>
@@ -304,14 +304,14 @@
         <details class="spot-acc">
           <summary class="spot-head">
             <span class="ward">藤沢宿・西富</span>
-            <h3>遊行寺 ― 時宗総本山と「敵味方供養」</h3>
-            <p class="teaser">敵も味方も等しく弔う。時宗総本山に残る、600年前の供養塔。</p>
+            <h3>Yugyoji Temple — Mourning Friend and Foe Alike</h3>
+            <p class="teaser">Friend and foe, mourned as equals — a 600-year-old stone tower keeps that vow.</p>
             <img class="thumb" src="assets/img/yugyoji.webp" alt="遊行寺の本堂と供養塔のイラスト">
           </summary>
           <div class="spot-body">
             <img class="body-img" src="assets/img/yugyoji.webp" alt="遊行寺の境内と敵味方供養塔（イラスト）">
-            <p>時宗の総本山・清浄光寺、通称遊行寺。1325年、4代遊行上人・呑海が開いた。境内には1418年建立の「怨親平等碑」――敵味方供養塔が残る。上杉禅秀の乱の死者を、敵味方の別なく弔った石塔だ。勝者も敗者も等しく供養する時宗の精神を、今に伝えている。</p>
-            <p class="src-line">出典：コトバンク（世界大百科事典ほか）</p>
+            <p>Yugyoji, formally Shojokoji, is the head temple of the Ji-shu school, founded in 1325. In its grounds stands a stone tower built in 1418 to mourn the dead of a civil clash — without distinguishing enemy from ally. It still carries the Ji-shu spirit that winners and losers deserve the same prayers.</p>
+            <p class="src-line">Source: Kotobank (Encyclopedia of Japan and others)</p>
           </div>
         </details>
       </article>
@@ -319,12 +319,14 @@
         <details class="spot-acc">
           <summary class="spot-head">
             <span class="ward">本町・白旗</span>
-            <h3>白旗神社 ― 義経を祀る宿場の鎮守</h3>
-            <p class="teaser">祭神は源義経。宿場の鎮守に、悲運の英雄が合祀された理由とは。</p>
+            <h3>Shirahata Shrine — The Post Town Shrine of Yoshitsune</h3>
+            <p class="teaser">Why does a post-town shrine enshrine the tragic hero Yoshitsune? The legend is in its name.</p>
+            <img class="thumb" src="assets/img/shirahata-shrine.webp" alt="Illustration of Shirahata Shrine with torii gate and white banners">
           </summary>
           <div class="spot-body">
-            <p>藤沢宿・坂戸町の総鎮守だった古社。もとは寒川神社の祭神を祀る寒川神社だったが、義経の首がこの地に葬られたという伝承から、1249年に源義経を合祀したと伝わる。近くには「伝・源義経首洗井戸」と首塚が残り、毎年6月13日には源義経公鎮霊祭が行われる。</p>
-            <p class="src-line">出典：Wikipedia／藤沢市教育文化センター</p>
+            <img class="body-img" src="assets/img/shirahata-shrine.webp" alt="Shirahata Shrine (illustration)">
+            <p>This old shrine guarded Fujisawa-juku. It first enshrined the deity of Samukawa Shrine, but in 1249 Minamoto no Yoshitsune was enshrined here too, following the tradition that his head was buried nearby. The legendary Head-Washing Well and head mound survive close by, and a memorial rite for Yoshitsune is held every June 13.</p>
+            <p class="src-line">Source: Wikipedia / Fujisawa City Education and Culture Center</p>
           </div>
         </details>
       </article>
@@ -332,31 +334,33 @@
         <details class="spot-acc">
           <summary class="spot-head">
             <span class="ward">長後</span>
-            <h3>長後 ― 大山道と八王子街道が交わった宿場町</h3>
-            <p class="teaser">街道が交わる場所に宿ができた。藤沢の北の玄関口の、もう一つの顔。</p>
+            <h3>Chogo — Where Two Highways Crossed</h3>
+            <p class="teaser">Two highways crossed, and an inn town grew — the other face of Fujisawa's northern gateway.</p>
+            <img class="thumb" src="assets/img/chogo.webp" alt="Illustration of Chogo post town at a highway crossing">
           </summary>
           <div class="spot-body">
-            <p>藤沢市の北端、江戸時代には大山街道と滝山街道（八王子街道）が交わる交通の要衝で、宿場町として店や宿が並んだ。旧藪鼻宿の面影を残す商店街には長後天満宮や道祖神が点在し、地名は鎌倉時代の渋谷庄司重田入道・長後坊に由来するともいわれる。市内で最も北にある長後駅が、今の玄関口だ。</p>
-            <p class="src-line">出典：藤沢地名の会／藤沢市</p>
+            <img class="body-img" src="assets/img/chogo.webp" alt="Chogo post town (illustration)">
+            <p>At Fujisawa's northern edge, the Oyama road and the Takiyama (Hachioji) road crossed in the Edo period, and inns and shops lined this busy junction. The old shopping street still holds Chogo Tenmangu Shrine and roadside Dosojin stones. Chogo Station, the city's northernmost, is its gateway today.</p>
+            <p class="src-line">Source: Fujisawa Place-Name Society / City of Fujisawa</p>
           </div>
         </details>
       </article>
     </div>
 
-    <h3 class="group-title">掘る ― 鎌倉に隣り合う中世の層</h3>
+    <h3 class="group-title">Digging Deep — Medieval Layers by Kamakura</h3>
     <div class="spots">
       <article class="spot" id="spot-5">
         <details class="spot-acc">
           <summary class="spot-head">
             <span class="ward">片瀬</span>
-            <h3>龍口寺 ― 龍口法難の霊跡</h3>
-            <p class="teaser">処刑の瞬間、江の島の方角から光が飛んだ。日蓮の命を救った奇跡の地。</p>
+            <h3>Ryukoji Temple — Where an Execution Stopped</h3>
+            <p class="teaser">At the moment of execution, light flew in from Enoshima — and the sword never fell.</p>
             <img class="thumb" src="assets/img/ryukoji.webp" alt="龍口寺の五重塔と光の玉のイラスト">
           </summary>
           <div class="spot-body">
             <img class="body-img" src="assets/img/ryukoji.webp" alt="龍口寺の五重塔と江の島の方角から飛ぶ光（イラスト）">
-            <p>片瀬の龍口刑場跡に建つ日蓮宗の霊跡本山。1271年9月、日蓮がここで斬首されそうになったが、江の島の方角から満月のような光が飛び来て刑は中止になったと伝わる「龍口法難」の舞台だ。1337年に弟子の日法が堂を建てたのが始まり。故事にちなむ「難除けの牡丹餅」でも知られる。</p>
-            <p class="src-line">出典：龍口寺公式サイト／Wikipedia</p>
+            <p>Ryukoji stands on the old Tatsunokuchi execution ground in Katase. In September 1271 Nichiren was about to be beheaded here when, tradition says, a moon-like light flew in from Enoshima and the execution was halted — the Tatsunokuchi Persecution. A disciple built a hall here in 1337. The temple is also known for its protective botamochi rice cakes.</p>
+            <p class="src-line">Source: Ryukoji Temple official site / Wikipedia</p>
           </div>
         </details>
       </article>
@@ -364,12 +368,14 @@
         <details class="spot-acc">
           <summary class="spot-head">
             <span class="ward">片瀬</span>
-            <h3>常立寺 ― 元の使者を弔う寺</h3>
-            <p class="teaser">750年前の元の使者を、今はモンゴルの力士たちが弔いに訪れる。</p>
+            <h3>Joritsuji Temple — Honoring the Mongol Envoys</h3>
+            <p class="teaser">Envoys executed 750 years ago are still honored here — now by Mongolian sumo wrestlers.</p>
+            <img class="thumb" src="assets/img/joritsuji.webp" alt="Illustration of Joritsuji Temple and its envoy memorial stupa">
           </summary>
           <div class="spot-body">
-            <p>龍口寺に隣り合う日蓮宗の寺。1275年、元（モンゴル）の国使・杜世忠ら5人が龍ノ口で処刑され、この地に葬られた。境内にある元使塚の五輪塔には、モンゴルで英雄の色とされる青い布が巻かれている。相撲の藤沢巡業の折にはモンゴル出身力士が供養に訪れるのが習わしだ。枝垂れ梅の名所でもある。</p>
-            <p class="src-line">出典：Wikipedia／nippon.com</p>
+            <img class="body-img" src="assets/img/joritsuji.webp" alt="Joritsuji Temple (illustration)">
+            <p>Next to Ryukoji, this Nichiren temple holds the graves of five Yuan (Mongol) envoys executed at Tatsunokuchi in 1275. Their five-ring stupa is wrapped in blue cloth, a heroic color in Mongolia. When sumo tours visit Fujisawa, Mongolian wrestlers customarily come to pay respects. The weeping plums are also famous.</p>
+            <p class="src-line">Source: Wikipedia / nippon.com</p>
           </div>
         </details>
       </article>
@@ -382,7 +388,7 @@
           </summary>
           <div class="spot-body">
             <p>お隣・鎌倉市腰越の古寺。1185年、平家を滅ぼした源義経は兄・頼朝の怒りを買い、鎌倉入りを止められてこの寺に滞在し、無実を訴える「腰越状」を書いたと伝わる。下書きとされる書状が今も残る。ただし手紙の真偽や、義経が本当に腰越に留められたかは、研究者の間でも議論が続いている。</p>
-            <p class="src-line">出典：Wikipedia／nippon.com</p>
+            <p class="src-line">Source: Wikipedia / nippon.com</p>
           </div>
         </details>
       </article>
@@ -401,7 +407,7 @@
       </article>
     </div>
 
-    <h3 class="group-title">巡る ― 海・文学・空の鉄道</h3>
+    <h3 class="group-title">Wandering — Sea, Literature &amp; a Sky Railway</h3>
     <div class="spots">
       <article class="spot" id="spot-9">
         <details class="spot-acc">
@@ -433,14 +439,14 @@
         <details class="spot-acc">
           <summary class="spot-head">
             <span class="ward">片瀬</span>
-            <h3>湘南モノレール ― 空を走る懸垂式</h3>
-            <p class="teaser">レールの下にぶら下がって走る。世界でも珍しい懸垂式の通勤電車。</p>
+            <h3>Shonan Monorail — The Hanging Railway</h3>
+            <p class="teaser">It hangs beneath its rail and flies over the streets — one of the world's rare suspended railways.</p>
             <img class="thumb" src="assets/img/shonan-monorail.webp" alt="懸垂式モノレールが住宅地の上を走るイラスト">
           </summary>
           <div class="spot-body">
             <img class="body-img" src="assets/img/shonan-monorail.webp" alt="湘南モノレールの懸垂式車両（イラスト）">
-            <p>大船と湘南江の島を結ぶ6.6kmの懸垂式モノレール。車両がレールにぶら下がるサフェージュ式は、実用線では世界的にも珍しい。1970年に部分開業し、翌1971年に全線が開通した。片瀬山トンネルを抜けた先の終点・湘南江の島駅は、龍口寺や常立寺の最寄り駅だ。</p>
-            <p class="src-line">出典：マイナビニュース／湘南モノレール公式</p>
+            <p>This 6.6 km suspended monorail links Ofuna with Shonan-Enoshima. Its SAFEGE system, with cars hanging below the rail, is rare among working railways worldwide. It partly opened in 1970 and was completed in 1971. The terminus, Shonan-Enoshima Station, is the closest stop for Ryukoji and Joritsuji temples.</p>
+            <p class="src-line">Source: Mynavi News / Shonan Monorail official site</p>
           </div>
         </details>
       </article>
@@ -448,22 +454,24 @@
   </section>
 
   <section class="block" id="legends">
-    <h2>伝説と怪談</h2>
-    <p class="sec-lead">藤沢に語り継がれる、少しだけ背筋の伸びる話。あくまで「言い伝え」としてお楽しみください。</p>
+    <h2>Legends &amp; Ghost Tales</h2>
+    <p class="sec-lead">Stories handed down in Fujisawa that may send a small chill down your spine. Please enjoy them strictly as folklore and urban legend.</p>
     <div class="panel legend-note">
-      <p><strong>このコーナーの約束ごと</strong>：ここで紹介するのは、言い伝えや民間伝承として語られてきた話であり、いずれも事実として確認されたものではありません。<strong>私有地や立入禁止区域には絶対に入らないでください。</strong>夜間に騒ぐなど近隣の迷惑になる行為も厳禁です。供養のための場所では、静かに敬意を持って接してください。</p>
+      <p><strong>Please read first:</strong> These stories are folklore and urban legends, not verified facts. <strong>Never enter private property or restricted areas.</strong> Do not disturb neighbors, especially at night. At memorial places, please be quiet and respectful.</p>
     </div>
     <div class="spots">
       <article class="spot" id="spot-12">
         <details class="spot-acc">
           <summary class="spot-head">
             <span class="ward">本町・白旗</span>
-            <h3>義経の首と金色の亀 ― 白旗の首塚伝説</h3>
-            <p class="teaser">首は亀の背に乗って川を遡った。藤沢だけに残る、義経の「死後」の伝説。</p>
+            <h3>Yoshitsune's Head and the Golden Turtle — The Shirahata Legend</h3>
+            <p class="teaser">A golden turtle carried it up the river — Fujisawa's strange, tender legend of Yoshitsune after death.</p>
+            <img class="thumb" src="assets/img/yoshitsune-legend.webp" alt="Illustration of the golden turtle legend on the Sakai River">
           </summary>
           <div class="spot-body">
-            <p>言い伝えでは、腰越で首実検を終えた義経の首は、境川を遡って金色の亀の背に乗り、白旗の川辺に流れ着いた。里人が首を洗い清めたとされる「首洗井戸」と首塚が今も残る。江戸時代の郷土史『我がすむ里』に記された話だが、『吾妻鏡』など史書にこの伝説の記録はない。</p>
-            <p class="src-line">出典：藤沢市教育文化センター</p>
+            <img class="body-img" src="assets/img/yoshitsune-legend.webp" alt="Golden turtle legend (illustration)">
+            <p>Folklore says that after the inspection at Koshigoe, Yoshitsune's head rode up the Sakai River on the back of a golden turtle and came ashore at Shirahata. The Head-Washing Well and head mound still remain. The tale appears in an Edo-period local history, but not in chronicles such as the Azuma Kagami. This is legend, not verified history.</p>
+            <p class="src-line">Source: Fujisawa City Education and Culture Center</p>
           </div>
         </details>
       </article>
@@ -512,10 +520,10 @@
   // エリアごとのピンの色（map2d.html と共通）
   var AREA_COLORS = {
     "藤沢宿": "#ff5252",
-    "藤沢宿・西富": "#ff7043",
-    "本町・白旗": "#ab47bc",
-    "長後": "#42a5f5",
-    "片瀬": "#1f9d8f",
+    "Fujisawa-juku / Nishitomi": "#ff7043",
+    "Honcho / Shirahata": "#ab47bc",
+    "Chogo": "#42a5f5",
+    "Katase": "#1f9d8f",
     "腰越（鎌倉市）": "#8d6e63",
     "大庭": "#66bb6a",
     "片瀬海岸": "#29b6f6",

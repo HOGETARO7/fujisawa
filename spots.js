@@ -2,16 +2,16 @@
 // 座標は公式情報・住所・Wikipedia等の出典で所在を確認できたものだけを登録する。推測の座標は入れない。
 // 記事を追加したら、所在を確認のうえここへ1件足す（anchor は index.html の記事 id="spot-記事番号"）。
 var SPOTS = [
-  {"name": "遊行寺（清浄光寺）", "area": "藤沢宿・西富", "lat": 35.34851, "lng": 139.48864, "desc": "時宗総本山。1418年の「敵味方供養塔」が境内に残る。", "anchor": "#spot-2"},
-  {"name": "白旗神社", "area": "本町・白旗", "lat": 35.35053, "lng": 139.47867, "desc": "源義経を合祀する藤沢宿の古社。首洗井戸と首塚が近くに残る。", "anchor": "#spot-3"},
-  {"name": "長後駅", "area": "長後", "lat": 35.4125, "lng": 139.46556, "desc": "藤沢市で最も北の駅。大山街道と滝山街道が交わった宿場町・長後の玄関口。", "anchor": "#spot-4", "note": "ピンは長後駅（長後エリアの入口）"},
-  {"name": "龍口寺", "area": "片瀬", "lat": 35.31171, "lng": 139.48936, "desc": "日蓮の「龍口法難」の舞台となった刑場跡に建つ霊跡本山。", "anchor": "#spot-5"},
-  {"name": "常立寺", "area": "片瀬", "lat": 35.31279, "lng": 139.48839, "desc": "1275年に処刑された元の国使を弔う寺。元使塚の五輪塔で知られる。", "anchor": "#spot-6"},
+  {"name": "Yugyoji Temple (Shojokoji)", "area": "Fujisawa-juku / Nishitomi", "lat": 35.34851, "lng": 139.48864, "desc": "Head temple of the Ji-shu school. Its 1418 tower mourns friend and foe alike.", "anchor": "#spot-2"},
+  {"name": "Shirahata Shrine", "area": "Honcho / Shirahata", "lat": 35.35053, "lng": 139.47867, "desc": "Old post-town shrine enshrining Yoshitsune. The Head-Washing Well and head mound are nearby.", "anchor": "#spot-3"},
+  {"name": "Chogo Station", "area": "Chogo", "lat": 35.4125, "lng": 139.46556, "desc": "Fujisawa's northernmost station, gateway to the old highway-crossing town of Chogo.", "anchor": "#spot-4", "note": "Pin is at Chogo Station, the entrance to the Chogo area"},
+  {"name": "Ryukoji Temple", "area": "Katase", "lat": 35.31171, "lng": 139.48936, "desc": "Temple on the execution ground where Nichiren's execution was halted in 1271.", "anchor": "#spot-5"},
+  {"name": "Joritsuji Temple", "area": "Katase", "lat": 35.31279, "lng": 139.48839, "desc": "Temple honoring the Yuan envoys executed in 1275, known for their five-ring stupa.", "anchor": "#spot-6"},
   {"name": "満福寺", "area": "腰越（鎌倉市）", "lat": 35.30764, "lng": 139.49503, "desc": "義経が「腰越状」をしたためたと伝わる、お隣・腰越の古寺。", "anchor": "#spot-7"},
   {"name": "大庭城址公園", "area": "大庭", "lat": 35.36111, "lng": 139.45139, "desc": "空堀と土塁が残る戦国の「土の城」。2021年に市指定史跡となった。", "anchor": "#spot-8"},
   {"name": "片瀬漁港", "area": "片瀬海岸", "lat": 35.30611, "lng": 139.48056, "desc": "境川河口の働く漁港。大型定置網としらすの港。", "anchor": "#spot-9"},
-  {"name": "湘南江の島駅", "area": "片瀬", "lat": 35.31178, "lng": 139.48772, "desc": "懸垂式モノレール・湘南モノレールの終点。龍口寺・常立寺の最寄り駅。", "anchor": "#spot-11"},
-  {"name": "伝・源義経首洗井戸", "area": "本町・白旗", "lat": 35.34814, "lng": 139.47889, "desc": "義経の首を洗い清めたと伝えられる井戸。首塚と並んで残る（言い伝え）。", "anchor": "#spot-12"},
+  {"name": "Shonan-Enoshima Station", "area": "Katase", "lat": 35.31178, "lng": 139.48772, "desc": "Terminus of the suspended Shonan Monorail. Closest station for Ryukoji and Joritsuji.", "anchor": "#spot-11"},
+  {"name": "Legendary Head-Washing Well of Yoshitsune", "area": "Honcho / Shirahata", "lat": 35.34814, "lng": 139.47889, "desc": "Well where Yoshitsune's head was said to be washed. Folklore only — please be respectful and do not enter private land.", "anchor": "#spot-12"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
