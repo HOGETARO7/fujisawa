@@ -164,7 +164,7 @@
   .spot {
     background: var(--card); border: 2px solid var(--card-border); border-radius: var(--radius);
     padding: 0;
-    box-shadow: 0 10px 22px rgba(255, 150, 60, 0.14);
+    box-shadow: 0 12px 26px rgba(255, 150, 60, 0.20);
     transition: transform .25s ease, box-shadow .25s ease;
     scroll-margin-top: 16px;
   }
@@ -563,6 +563,36 @@
           </div>
         </details>
       </article>
+      <article class="spot" id="spot-22">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">Minami-Fujisawa</span>
+            <h3>Enoden — The Little Railway That Refused to Die</h3>
+            <p class="teaser">It derailed on day one and nearly closed in the 1960s — yet it outlived every road built to replace it.</p>
+            <img class="thumb" src="assets/img/enoden-railway.webp" alt="Illustration of a green Enoden train threading between houses in Fujisawa">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/enoden-railway.webp" alt="Enoden train in a Fujisawa residential street (illustration)">
+            <p>The Enoden opened on September 1, 1902, running from Fujisawa to Katase with just four cars — and derailed at Kugenuma on its very first day. Owned for years by electric power companies, it grew toward Kamakura, threading gardens and back streets. In the 1960s, cars and buses nearly killed it; then traffic jams proved the little train more reliable, riders returned, and in 2014 the line was named a Civil Engineering Heritage site.</p>
+            <p class="src-line">Source: Wikipedia "Enoshima Electric Railway Line" / Magcul, Kanagawa Prefecture</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-23">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">Fujisawa Goten</span>
+            <h3>Fujisawa Goten — The Shogun's Palace That Vanished</h3>
+            <p class="teaser">Three shoguns slept here 28 times — now only bridge names and a quiet park remember the moated palace.</p>
+            <img class="thumb" src="assets/img/fujisawa-goten.webp" alt="Illustration of the moated Fujisawa Goten palace beside the Tokaido road">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/fujisawa-goten.webp" alt="Fujisawa Goten palace site, now near Gotenbe Park (illustration)">
+            <p>Before Fujisawa-juku even existed, Tokugawa Ieyasu built a rest palace north of the post town around 1596, ringed by water moats on a plot of some 6,000 tsubo. Ieyasu, Hidetada and Iemitsu used it 28 times by 1634. After the great Meireki fire, its timbers were taken to rebuild Edo Castle, and by 1682 the site was farmland. Today Gotenbashi bridge, Jinya Lane and Gotenbe Park keep its name alive.</p>
+            <p class="src-line">Source: Wikipedia "Fujisawa Goten" / City of Fujisawa</p>
+          </div>
+        </details>
+      </article>
     </div>
   </section>
 
@@ -665,7 +695,9 @@
     "Kugenuma Coast": "#00897b",
     "Kugenuma-Higashi": "#26c6da",
     "Tsujido West Coast": "#ff8a65",
-    "Nishimatano": "#3949ab"
+    "Nishimatano": "#3949ab",
+    "Minami-Fujisawa": "#fb8c00",
+    "Fujisawa Goten": "#ad1457"
   };
 
   var map = L.map("embed-map", { scrollWheelZoom: false });

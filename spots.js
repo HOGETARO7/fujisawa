@@ -22,6 +22,8 @@ var SPOTS = [
   {"name": "Old Kondo House", "area": "Kugenuma-Higashi", "lat": 35.332902, "lng": 139.489044, "desc": "1925 villa by Arata Endo, a Frank Lloyd Wright apprentice, at Kugenuma-Higashi 8-1. Saved by citizens and relocated in 1981.", "anchor": "#spot-19"},
   {"name": "Tsujido Seaside Park (former firing range)", "area": "Tsujido West Coast", "lat": 35.32083, "lng": 139.45, "desc": "Park opened in 1971 at Tsujido Nishi-Kaigan 3-2, on the former shogunate, navy and US firing range returned in 1959.", "anchor": "#spot-20"},
   {"name": "Oguri-zuka Mound", "area": "Nishimatano", "lat": 35.379514, "lng": 139.486212, "desc": "Mound at Nishimatano 410, told in folklore as Oguri Hangan's grave and the entrance to the underworld. Legend only — please be respectful and do not enter private land.", "anchor": "#spot-21"},
+  {"name": "Enoden Fujisawa Station", "area": "Minami-Fujisawa", "lat": 35.33722, "lng": 139.48722, "desc": "Terminus of the Enoden at Minami-Fujisawa 21-1. The line opened from here in 1902 and survived a near-closure in the 1960s.", "anchor": "#spot-22"},
+  {"name": "Gotenbe Park (Fujisawa Goten site)", "area": "Fujisawa Goten", "lat": 35.35028, "lng": 139.48, "desc": "Park in Fujisawa 2-chome named after Tokugawa Ieyasu's Fujisawa Goten palace, used by three shoguns and demolished after 1657.", "anchor": "#spot-23", "note": "Pin is at Gotenbe Park, beside the former palace grounds"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
