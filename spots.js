@@ -16,6 +16,8 @@ var SPOTS = [
   {"name": "Legendary Head-Washing Well of Yoshitsune", "area": "Honcho / Shirahata", "lat": 35.34814, "lng": 139.47889, "desc": "Well where Yoshitsune's head was said to be washed. Folklore only — please be respectful and do not enter private land.", "anchor": "#spot-12"},
   {"name": "Koyo-juku Site", "area": "Hatori", "lat": 35.34425, "lng": 139.459528, "desc": "Site of the Meiji-era village academy where the young Yoshida Shigeru studied. A city-designated historic site.", "anchor": "#spot-14"},
   {"name": "Old Morgan House Garden", "area": "Daigiri", "lat": 35.35657, "lng": 139.495239, "desc": "Garden of architect J.H. Morgan's own 1931 house at Daigiri 1122, damaged by fires in 2007 and 2008; rebuilding is planned.", "anchor": "#spot-15"},
+  {"name": "Nie Er Memorial Square", "area": "Kugenuma Coast", "lat": 35.317192, "lng": 139.468046, "desc": "Seaside memorial to Nie Er, composer of China's national anthem, who drowned at Kugenuma Coast in 1935. At Kugenuma-Kaigan 2-18-18.", "anchor": "#spot-16"},
+  {"name": "Katase Suwa Shrine", "area": "Katase", "lat": 35.317111, "lng": 139.486115, "desc": "Shrine founded in 723 in Katase, said to be the oldest branch of Suwa Taisha in Japan.", "anchor": "#spot-17"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
