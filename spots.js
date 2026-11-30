@@ -29,6 +29,8 @@ var SPOTS = [
   {"name": "Boat Jizo of Oba (Fune Jizo)", "area": "Oba", "lat": 35.358138, "lng": 139.452758, "desc": "Boat-shaped Jizo at Oba-Joshita 5202-7, site of the folklore of the old woman and the fall of Oba Castle. Legend only — please be respectful and do not enter private land.", "anchor": "#spot-27"},
   {"name": "Fujisawa Airfield site (Ebara Fujisawa Plant)", "area": "Hon-Fujisawa", "lat": 35.35819, "lng": 139.46379, "desc": "Site of the wartime Fujisawa Naval Air Group airfield at Hon-Fujisawa 4-2-1, now mostly the Ebara Fujisawa Plant.", "anchor": "#spot-28", "note": "Pin is at the Ebara Fujisawa Plant, which covers most of the former airfield site"},
   {"name": "Kao-in Temple", "area": "Nishimatano", "lat": 35.376806, "lng": 139.48972, "desc": "Soto Zen temple at Nishimatano 866, founded in 1604, keeping the Enma statue rescued from a fire in 1840. Please visit respectfully.", "anchor": "#spot-29"},
+  {"name": "Fujisawa SST Central Park", "area": "Tsujido Motomachi", "lat": 35.336056, "lng": 139.465411, "desc": "Central Park of Fujisawa Sustainable Smart Town at Tsujido Motomachi 6-11-3, built on the former Panasonic factory site and opened in 2014.", "anchor": "#spot-30", "note": "Pin is at Fujisawa SST Central Park, inside the smart town"},
+  {"name": "Daikoku Bridge (Koide River)", "area": "Endo", "lat": 35.385017, "lng": 139.4307, "desc": "Bridge in Endo over the Koide River, start of the roughly 3 km red spider lily stretch tended by local volunteers.", "anchor": "#spot-31", "note": "Pin is at the Daikoku Bridge plaza on the Koide River"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
