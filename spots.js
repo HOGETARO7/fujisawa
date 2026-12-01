@@ -70,6 +70,8 @@ var SPOTS = [
   {"name": "Myozenji Temple (Xu Fu legend graves)", "area": "Fujisawa-juku", "lat": 35.34879, "lng": 139.481522, "desc": "Temple at Fujisawa 1-5-3 whose Fukuoka family graves are told in folklore to descend from Xu Fu, the Qin-dynasty alchemist. Legend only — please visit respectfully and do not enter restricted areas.", "anchor": "#spot-69"},
   {"name": "Kugenuma Kaihin Park (former Kugenuma Pool Garden)", "area": "Kugenuma Coast", "lat": 35.316444, "lng": 139.465944, "desc": "Seaside park at Kugenuma Kaigan 4-4-1, on the site of the Odakyu-run Kugenuma Pool Garden (1961-2000); now the HUG-RIDE PARK skate park.", "anchor": "#spot-70", "note": "Pin is at Kugenuma Kaihin Park (Wikipedia coordinates)"},
   {"name": "Shonan Lifetown", "area": "Oba", "lat": 35.365, "lng": 139.446667, "desc": "New town of 341 hectares built 1971-1992 to a Kisho Kurokawa plan; one slice belongs to Chigasaki City after a planned land swap collapsed in 1988.", "anchor": "#spot-71", "note": "Pin is near the Shonan Oba Civic Center (Wikipedia coordinates)"},
+  {"name": "Isuzu Plaza (Isuzu Fujisawa Plant)", "area": "Tsuchidana", "lat": 35.39889, "lng": 139.45667, "desc": "Free truck museum at Tsuchidana 8, opened in 2017 beside Isuzu's Fujisawa Plant (opened 1961); the plant covers most of southern Tsuchidana.", "anchor": "#spot-72"},
+  {"name": "Keio University Shonan Fujisawa Campus (SFC)", "area": "Endo", "lat": 35.388333, "lng": 139.428333, "desc": "Keio campus at Endo 5322, opened in 1990 as a fully networked campus shaped by Jun Murai, called the father of the internet in Japan.", "anchor": "#spot-73"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
