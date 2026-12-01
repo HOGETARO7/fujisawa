@@ -68,6 +68,8 @@ var SPOTS = [
   {"name": "Tengakuin Temple", "area": "Watauchi", "lat": 35.344667, "lng": 139.502889, "desc": "Soto Zen temple at Watauchi 1-1-1, rebuilt by Hojo Tsunashige to mourn Hojo Soun; its formal name is Soun Zen Temple.", "anchor": "#spot-66"},
   {"name": "Kinshazan Kannon-do", "area": "Fujisawa-juku", "lat": 35.345194, "lng": 139.48639, "desc": "Kannon hall at Fujisawa 692, founded in the Kan'ei era (1624-1645) just south of Yugyoji Bridge; its grounds hold the Hanakuro Inari shrine and the 1929 'Ah, September 1st' earthquake memorial stone.", "anchor": "#spot-68"},
   {"name": "Myozenji Temple (Xu Fu legend graves)", "area": "Fujisawa-juku", "lat": 35.34879, "lng": 139.481522, "desc": "Temple at Fujisawa 1-5-3 whose Fukuoka family graves are told in folklore to descend from Xu Fu, the Qin-dynasty alchemist. Legend only — please visit respectfully and do not enter restricted areas.", "anchor": "#spot-69"},
+  {"name": "Kugenuma Kaihin Park (former Kugenuma Pool Garden)", "area": "Kugenuma Coast", "lat": 35.316444, "lng": 139.465944, "desc": "Seaside park at Kugenuma Kaigan 4-4-1, on the site of the Odakyu-run Kugenuma Pool Garden (1961-2000); now the HUG-RIDE PARK skate park.", "anchor": "#spot-70", "note": "Pin is at Kugenuma Kaihin Park (Wikipedia coordinates)"},
+  {"name": "Shonan Lifetown", "area": "Oba", "lat": 35.365, "lng": 139.446667, "desc": "New town of 341 hectares built 1971-1992 to a Kisho Kurokawa plan; one slice belongs to Chigasaki City after a planned land swap collapsed in 1988.", "anchor": "#spot-71", "note": "Pin is near the Shonan Oba Civic Center (Wikipedia coordinates)"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
