@@ -49,6 +49,8 @@ var SPOTS = [
   {"name": "Chigogafuchi", "area": "Enoshima", "lat": 35.2987385, "lng": 139.4744322, "desc": "Rocky shore at Enoshima 2-5-2 named, in folklore, for the lost temple page Shiragiku. Legend only — the rocks are slippery; stay on the paths and keep back from the edge.", "anchor": "#spot-47"},
   {"name": "Shinbayashi Park (old Koike house & Fukuhara gatehouse)", "area": "Kawana", "lat": 35.330694, "lng": 139.492722, "desc": "Park at Kawana 411-1 preserving two relocated thatched headmen's houses: the 1841 Koike house and the late-Edo Fukuhara nagayamon gatehouse.", "anchor": "#spot-48"},
   {"name": "Suwa Shrine (Daigiri)", "area": "Daigiri", "lat": 35.348306, "lng": 139.489722, "desc": "Shrine at Daigiri 3-7-2, founded in 1335 as Yugyoji's guardian shrine and moved twice before settling here in 1699.", "anchor": "#spot-49"},
+  {"name": "Tsujido Suwa Shrine", "area": "Tsujido Motomachi", "lat": 35.3314806, "lng": 139.4525667, "desc": "Shrine at Tsujido Motomachi 3-15-15, founded in 1159. Its July grand festival parades four doll floats, city-designated folk cultural properties, rising some nine metres.", "anchor": "#spot-50"},
+  {"name": "Ryuko Myojin Shrine", "area": "Koshigoe (Kamakura)", "lat": 35.318194, "lng": 139.507028, "desc": "Shrine at Koshigoe 1548-4 enshrining Gozuryu, the five-headed dragon of the Enoshima legend. It stood beside Ryukoji in Katase, Fujisawa, until 1978.", "anchor": "#spot-51"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
