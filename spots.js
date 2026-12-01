@@ -65,10 +65,12 @@ var SPOTS = [
   {"name": "Sogen-in Temple (dragon bone)", "area": "Oba", "lat": 35.352444, "lng": 139.452722, "desc": "Soto Zen temple at Oba 819, founded in 1505, preserving a great bone told in folklore as a dragon bone and once used in rain-making rites. Legend only — please visit respectfully and do not enter restricted areas.", "anchor": "#spot-63"},
   {"name": "Sekiji Shoten Storehouses (Pan no Kura Fudo bakery)", "area": "Honcho / Shirahata", "lat": 35.34683, "lng": 139.481162, "desc": "Storehouses at Honmachi 4-5-20: a grain storehouse of 1886 and a fertiliser storehouse of 1907, registered cultural properties in 2016; the grain storehouse is now the Pan no Kura Fudo bakery cafe.", "anchor": "#spot-64", "note": "Pin is at the Honmachi 4-5 block (the storehouses stand beside Jokōji temple, addressed 4-5-21 in the Benkei-zuka pin)"},
   {"name": "Old Goto Clinic (Kugenuma Tachibana Community House)", "area": "Kugenuma Tachibana", "lat": 35.334251, "lng": 139.484141, "desc": "Pre-war clinic at Kugenuma Tachibana 1-14-7 blending Japanese and Western styles, registered in 2010 and donated to the city in 2013; now a community house.", "anchor": "#spot-65", "note": "Pin is at the Kugenuma Tachibana Community House (Places information)"},
+  {"name": "Tengakuin Temple", "area": "Watauchi", "lat": 35.344667, "lng": 139.502889, "desc": "Soto Zen temple at Watauchi 1-1-1, rebuilt by Hojo Tsunashige to mourn Hojo Soun; its formal name is Soun Zen Temple.", "anchor": "#spot-66"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
 var SPOTS_UNCONFIRMED = [
   {"no": 13, "area": "Katase / Enoshima", "title": "The Five-Headed Dragon and the Heavenly Maiden", "memo": "The legend spans the whole island, so no pin for now."},
+  {"no": 67, "area": "Fujisawa-juku", "title": "Fujisawa Racecourse — The Oval That Paid for the Rebuilding", "memo": "座標未確認: the 1930 reconstruction map shows the oval above the Tokaido streets, but no verified coordinates for the vanished course were obtained, so no pin for now."},
   {"no": 25, "area": "Katase Coast", "title": "Nishihama Lifeguards — Japan's First Lifeguard Club", "memo": "座標未確認: the patrolled beach stretches about 1 km from the Sakai River to the Hikiji River and no single verified point was obtained, so no pin for now."},
 ];
