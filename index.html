@@ -204,10 +204,10 @@
   .spot-acc[open ] .spot-head::after { content: "−"; }
   .spot-head:hover { background: rgba(255, 159, 69, 0.07); }
   .spot-head:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-  .spot-head:has(.thumb) { padding-right: 116px; min-height: 152px; }
+  .spot-head:has(.thumb) { padding-right: 120px; min-height: 152px; }
   .spot-head .thumb {
     position: absolute; right: 16px; top: 56px;
-    width: 96px; height: 96px; object-fit: cover;
+    width: 100px; height: 100px; object-fit: cover;
     border-radius: 14px; border: 2px solid var(--card-border);
     box-shadow: 0 6px 16px rgba(120, 70, 20, 0.25);
   }
@@ -1163,6 +1163,36 @@
           </div>
         </details>
       </article>
+      <article class="spot" id="spot-66">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">Watauchi</span>
+            <h3>Tengakuin Temple — The Temple That Bears Hojo Soun's Name</h3>
+            <p class="teaser">A warlord's memorial temple hides in Watauchi — its full name literally calls it the Soun Zen Temple.</p>
+            <img class="thumb" src="assets/img/tengakuin-soun-temple.webp" alt="Illustration of Tengakuin Temple gate and hall among pines, with its bronze bell and a golden thousand-armed Kannon">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/tengakuin-soun-temple.webp" alt="Tengakuin Temple in Watauchi (illustration)">
+            <p>At Watauchi 1-1-1 stands Tengakuin, a Soto Zen temple whose formal name, Soun Zen Temple, honours Hojo Soun. A hermitage kept here in the late 1400s by the monk Kyodo Genpaku was rebuilt as a temple by Tamanawa Castle lord Hojo Tsunashige to mourn Soun, with Soun as its founding patron. Tokugawa Ieyasu granted it a 30-koku vermilion-seal estate in 1591, and its small late-Muromachi thousand-armed Kannon and its 1774 bell still remain.</p>
+            <p class="src-line">Source: Wikipedia "Tengakuin (Fujisawa)" / Fujisawa City cultural-properties hiking course</p>
+          </div>
+        </details>
+      </article>
+      <article class="spot" id="spot-67">
+        <details class="spot-acc">
+          <summary class="spot-head">
+            <span class="ward">Fujisawa-juku</span>
+            <h3>Fujisawa Racecourse — The Oval That Paid for the Rebuilding</h3>
+            <p class="teaser">Fujisawa once had a racecourse — built so the town could pay for its own earthquake recovery.</p>
+            <img class="thumb" src="assets/img/fujisawa-racecourse-1927.webp" alt="Illustration of the oval Fujisawa Racecourse in the 1920s above the Tokaido post town, with racehorses, spectators and an early electric train">
+          </summary>
+          <div class="spot-body">
+            <img class="body-img" src="assets/img/fujisawa-racecourse-1927.webp" alt="Fujisawa Racecourse in the late 1920s (illustration)">
+            <p>On the 1930 reconstruction map of Fujisawa, a clear oval sits above the Tokaido streets: the Fujisawa Racecourse. The city history notes it was built as a way to raise funds for recovery from the 1923 Great Kanto Earthquake, and Fujisawa racing was held there in 1927. When the Odakyu Enoshima Line opened in 1929, crowds could ride in by train, and the course thrived — a vanished leisure landmark of the rebuilding years.</p>
+            <p class="src-line">Source: City of Fujisawa, Koho Fujisawa — the 1930 Great Fujisawa Reconstruction City Map</p>
+          </div>
+        </details>
+      </article>
     </div>
   </section>
 
@@ -1376,7 +1406,8 @@
     "Tsujido": "#00897b",
     "Kugenuma Ishigami": "#d84315",
     "Zenyo": "#43a047",
-    "Kugenuma Tachibana": "#4e342e"
+    "Kugenuma Tachibana": "#4e342e",
+    "Watauchi": "#c0ca33"
   };
 
   var map = L.map("embed-map", { scrollWheelZoom: false });
