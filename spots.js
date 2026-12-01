@@ -57,6 +57,8 @@ var SPOTS = [
   {"name": "Tsujido Station", "area": "Tsujido", "lat": 35.336833, "lng": 139.447083, "desc": "Station at Tsujido 1-1-1, opened 1 December 1916 as a petition station funded by local residents.", "anchor": "#spot-55"},
   {"name": "Enoshima Benten Bridge", "area": "Katase Coast", "lat": 35.30361, "lng": 139.48194, "desc": "Pedestrian bridge to Enoshima, 389 m long. A first pier opened in 1891; the permanent bridge named by public vote opened in 1949 and was rebuilt in concrete in 1958.", "anchor": "#spot-56", "note": "Pin is at the Enoshima Ohashi / Benten Bridge crossing (Wikipedia coordinates)"},
   {"name": "Tsujido Danchi", "area": "Tsujido West Coast", "lat": 35.32389, "lng": 139.445, "desc": "Public housing estate in Tsujido Nishi-Kaigan, built on the returned US Navy firing range; families moved in from October 1964 and its blocks first used aluminium sashes.", "anchor": "#spot-57"},
+  {"name": "Enoshima Benzaiten Waymarker (Sugiyama Kengyo)", "area": "Kugenuma Ishigami", "lat": 35.335066, "lng": 139.487649, "desc": "Pointed stone waymarker at Kugenuma-Ishigami 1-12-9, one of twelve city-designated markers set by blind acupuncturist Sugiyama Waichi around 1689 along the road to Enoshima, carved deep enough to read by touch.", "anchor": "#spot-58", "note": "Pin is at one surviving waymarker in Kugenuma-Ishigami"},
+  {"name": "Oba Shrine (Inari)", "area": "Oba", "lat": 35.360417, "lng": 139.458472, "desc": "Shrine at Inari 997, one of two shrines claiming to be the Oba Shrine listed in the 927 Engishiki register; it enshrines the warlord Oba Saburo Kagechika.", "anchor": "#spot-59"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
