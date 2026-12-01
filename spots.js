@@ -53,6 +53,8 @@ var SPOTS = [
   {"name": "Ryuko Myojin Shrine", "area": "Koshigoe (Kamakura)", "lat": 35.318194, "lng": 139.507028, "desc": "Shrine at Koshigoe 1548-4 enshrining Gozuryu, the five-headed dragon of the Enoshima legend. It stood beside Ryukoji in Katase, Fujisawa, until 1978.", "anchor": "#spot-51"},
   {"name": "Honrenji Temple", "area": "Katase", "lat": 35.313722, "lng": 139.489139, "desc": "Temple at Katase 3-4-41, said to have been founded in 595 and rebuilt by Yoritomo in 1184; tradition says Nichiren rested here after 1271.", "anchor": "#spot-52"},
   {"name": "Enoshima Iwaya Caves", "area": "Enoshima", "lat": 35.298596, "lng": 139.475331, "desc": "Sea caves at Enoshima 2-chome, told in shrine tradition to be the birthplace of Benzaiten worship. Legend only — stay on marked paths and keep back from the edge.", "anchor": "#spot-53"},
+  {"name": "Enoshima Yacht Harbour (Shonan Port)", "area": "Enoshima", "lat": 35.3016056, "lng": 139.4857444, "desc": "Japan's first racing harbour at Enoshima 1-12-2, built 1961-64 for the Tokyo Olympics and used again for Tokyo 2020 sailing.", "anchor": "#spot-54"},
+  {"name": "Tsujido Station", "area": "Tsujido", "lat": 35.336833, "lng": 139.447083, "desc": "Station at Tsujido 1-1-1, opened 1 December 1916 as a petition station funded by local residents.", "anchor": "#spot-55"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
