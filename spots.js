@@ -47,6 +47,8 @@ var SPOTS = [
   {"name": "Sakaeyu Shonankan (sento)", "area": "Kameino / Mutsuai", "lat": 35.384106, "lng": 139.471969, "desc": "Old-style sento at Kameino 1-10-13 heating groundwater with firewood; since 2023 also home to the Ofuro no Engawa Mutsuai Bunko community library.", "anchor": "#spot-45"},
   {"name": "Terrace Mall Shonan (Kantoku steel works site)", "area": "Tsujido Kandai", "lat": 35.33861, "lng": 139.44528, "desc": "Mall at Tsujido Kandai 1-3-1, on the site of the Kantoku steel works that stood north of Tsujido Station from 1938 to the 2000s.", "anchor": "#spot-46", "note": "Pin is at Terrace Mall Shonan, built on the former factory site"},
   {"name": "Chigogafuchi", "area": "Enoshima", "lat": 35.2987385, "lng": 139.4744322, "desc": "Rocky shore at Enoshima 2-5-2 named, in folklore, for the lost temple page Shiragiku. Legend only — the rocks are slippery; stay on the paths and keep back from the edge.", "anchor": "#spot-47"},
+  {"name": "Shinbayashi Park (old Koike house & Fukuhara gatehouse)", "area": "Kawana", "lat": 35.330694, "lng": 139.492722, "desc": "Park at Kawana 411-1 preserving two relocated thatched headmen's houses: the 1841 Koike house and the late-Edo Fukuhara nagayamon gatehouse.", "anchor": "#spot-48"},
+  {"name": "Suwa Shrine (Daigiri)", "area": "Daigiri", "lat": 35.348306, "lng": 139.489722, "desc": "Shrine at Daigiri 3-7-2, founded in 1335 as Yugyoji's guardian shrine and moved twice before settling here in 1699.", "anchor": "#spot-49"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
