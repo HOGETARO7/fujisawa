@@ -55,6 +55,8 @@ var SPOTS = [
   {"name": "Enoshima Iwaya Caves", "area": "Enoshima", "lat": 35.298596, "lng": 139.475331, "desc": "Sea caves at Enoshima 2-chome, told in shrine tradition to be the birthplace of Benzaiten worship. Legend only — stay on marked paths and keep back from the edge.", "anchor": "#spot-53"},
   {"name": "Enoshima Yacht Harbour (Shonan Port)", "area": "Enoshima", "lat": 35.3016056, "lng": 139.4857444, "desc": "Japan's first racing harbour at Enoshima 1-12-2, built 1961-64 for the Tokyo Olympics and used again for Tokyo 2020 sailing.", "anchor": "#spot-54"},
   {"name": "Tsujido Station", "area": "Tsujido", "lat": 35.336833, "lng": 139.447083, "desc": "Station at Tsujido 1-1-1, opened 1 December 1916 as a petition station funded by local residents.", "anchor": "#spot-55"},
+  {"name": "Enoshima Benten Bridge", "area": "Katase Coast", "lat": 35.30361, "lng": 139.48194, "desc": "Pedestrian bridge to Enoshima, 389 m long. A first pier opened in 1891; the permanent bridge named by public vote opened in 1949 and was rebuilt in concrete in 1958.", "anchor": "#spot-56", "note": "Pin is at the Enoshima Ohashi / Benten Bridge crossing (Wikipedia coordinates)"},
+  {"name": "Tsujido Danchi", "area": "Tsujido West Coast", "lat": 35.32389, "lng": 139.445, "desc": "Public housing estate in Tsujido Nishi-Kaigan, built on the returned US Navy firing range; families moved in from October 1964 and its blocks first used aluminium sashes.", "anchor": "#spot-57"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
