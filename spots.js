@@ -51,6 +51,8 @@ var SPOTS = [
   {"name": "Suwa Shrine (Daigiri)", "area": "Daigiri", "lat": 35.348306, "lng": 139.489722, "desc": "Shrine at Daigiri 3-7-2, founded in 1335 as Yugyoji's guardian shrine and moved twice before settling here in 1699.", "anchor": "#spot-49"},
   {"name": "Tsujido Suwa Shrine", "area": "Tsujido Motomachi", "lat": 35.3314806, "lng": 139.4525667, "desc": "Shrine at Tsujido Motomachi 3-15-15, founded in 1159. Its July grand festival parades four doll floats, city-designated folk cultural properties, rising some nine metres.", "anchor": "#spot-50"},
   {"name": "Ryuko Myojin Shrine", "area": "Koshigoe (Kamakura)", "lat": 35.318194, "lng": 139.507028, "desc": "Shrine at Koshigoe 1548-4 enshrining Gozuryu, the five-headed dragon of the Enoshima legend. It stood beside Ryukoji in Katase, Fujisawa, until 1978.", "anchor": "#spot-51"},
+  {"name": "Honrenji Temple", "area": "Katase", "lat": 35.313722, "lng": 139.489139, "desc": "Temple at Katase 3-4-41, said to have been founded in 595 and rebuilt by Yoritomo in 1184; tradition says Nichiren rested here after 1271.", "anchor": "#spot-52"},
+  {"name": "Enoshima Iwaya Caves", "area": "Enoshima", "lat": 35.298596, "lng": 139.475331, "desc": "Sea caves at Enoshima 2-chome, told in shrine tradition to be the birthplace of Benzaiten worship. Legend only — stay on marked paths and keep back from the edge.", "anchor": "#spot-53"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
