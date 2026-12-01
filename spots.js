@@ -59,6 +59,8 @@ var SPOTS = [
   {"name": "Tsujido Danchi", "area": "Tsujido West Coast", "lat": 35.32389, "lng": 139.445, "desc": "Public housing estate in Tsujido Nishi-Kaigan, built on the returned US Navy firing range; families moved in from October 1964 and its blocks first used aluminium sashes.", "anchor": "#spot-57"},
   {"name": "Enoshima Benzaiten Waymarker (Sugiyama Kengyo)", "area": "Kugenuma Ishigami", "lat": 35.335066, "lng": 139.487649, "desc": "Pointed stone waymarker at Kugenuma-Ishigami 1-12-9, one of twelve city-designated markers set by blind acupuncturist Sugiyama Waichi around 1689 along the road to Enoshima, carved deep enough to read by touch.", "anchor": "#spot-58", "note": "Pin is at one surviving waymarker in Kugenuma-Ishigami"},
   {"name": "Oba Shrine (Inari)", "area": "Oba", "lat": 35.360417, "lng": 139.458472, "desc": "Shrine at Inari 997, one of two shrines claiming to be the Oba Shrine listed in the 927 Engishiki register; it enshrines the warlord Oba Saburo Kagechika.", "anchor": "#spot-59"},
+  {"name": "Iwamotoro Roman Bath", "area": "Enoshima", "lat": 35.3011722, "lng": 139.4803361, "desc": "Roman-style bath built around 1930 at the Iwamotoro inn, Enoshima 2-2-7, under a glass dome with peacock stained glass; a registered tangible cultural property since 2001.", "anchor": "#spot-60"},
+  {"name": "Kikuya (former paper wholesaler)", "area": "Fujisawa-juku", "lat": 35.34688127, "lng": 139.48526486, "desc": "Black-plastered storehouse shop at Fujisawa 1-751-1, built in 1911 for an Edo-period tea and paper wholesaler; its Bunko storehouse dates to 1861.", "anchor": "#spot-61", "note": "Pin is at the former Kikuya (Places information)"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
