@@ -61,6 +61,8 @@ var SPOTS = [
   {"name": "Oba Shrine (Inari)", "area": "Oba", "lat": 35.360417, "lng": 139.458472, "desc": "Shrine at Inari 997, one of two shrines claiming to be the Oba Shrine listed in the 927 Engishiki register; it enshrines the warlord Oba Saburo Kagechika.", "anchor": "#spot-59"},
   {"name": "Iwamotoro Roman Bath", "area": "Enoshima", "lat": 35.3011722, "lng": 139.4803361, "desc": "Roman-style bath built around 1930 at the Iwamotoro inn, Enoshima 2-2-7, under a glass dome with peacock stained glass; a registered tangible cultural property since 2001.", "anchor": "#spot-60"},
   {"name": "Kikuya (former paper wholesaler)", "area": "Fujisawa-juku", "lat": 35.34688127, "lng": 139.48526486, "desc": "Black-plastered storehouse shop at Fujisawa 1-751-1, built in 1911 for an Edo-period tea and paper wholesaler; its Bunko storehouse dates to 1861.", "anchor": "#spot-61", "note": "Pin is at the former Kikuya (Places information)"},
+  {"name": "Green House (former Fujisawa Country Club clubhouse)", "area": "Zenyo", "lat": 35.36075, "lng": 139.475722, "desc": "Spanish-style clubhouse at Zenyo 7-1-2, designed by Antonin Raymond and completed in 1932; now the Kanagawa Prefectural Sports Center reception and a registered cultural property.", "anchor": "#spot-62"},
+  {"name": "Sogen-in Temple (dragon bone)", "area": "Oba", "lat": 35.352444, "lng": 139.452722, "desc": "Soto Zen temple at Oba 819, founded in 1505, preserving a great bone told in folklore as a dragon bone and once used in rain-making rites. Legend only — please visit respectfully and do not enter restricted areas.", "anchor": "#spot-63"},
 ];
 
 // 座標未確認の記事（所在が確認できたら SPOTS へ移す）
